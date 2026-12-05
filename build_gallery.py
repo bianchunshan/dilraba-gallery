@@ -1,0 +1,124 @@
+#!/usr/bin/env python3
+"""Generate index.html from new_photos.json with uniform 2:3 dark-gold studio gallery UI."""
+import datetime as dt
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+
+
+def build():
+    photos = json.loads((ROOT / "new_photos.json").read_text(encoding="utf-8"))
+    photos.sort(key=lambda x: x["rank"])
+    n = len(photos)
+    top_score = max((p["score"] for p in photos), default=9.8)
+    c94 = sum(1 for p in photos if p["score"] >= 9.4)
+    c90 = sum(1 for p in photos if p["score"] >= 9.0)
+    c86 = sum(1 for p in photos if p["score"] >= 8.6)
+    updated = dt.date.today().strftime("%m.%d")
+    og_img = photos[0]["thumb_720"] if photos else ""
+
+    cards = []
+    for p in photos:
+        cards.append(
+            f'<a class="card" href="{p["src"]}" data-rank="{p["rank"]}" data-score="{p["score"]}" '
+            f'data-meta="脸高 {p["face_h"]*100:.1f}% · 眼线 {p["eye_y"]*100:.1f}% · 人物高 {p["person_h"]*100:.1f}%">'
+            f'<span class="badge">#{p["rank"]} <span class="score">{p["score"]}</span></span>'
+            f'<img src="{p["thumb_480"]}" srcset="{p["thumb_480"]} 480w, {p["thumb_720"]} 720w" '
+            f'sizes="(max-width:640px) 48vw, 260px" width="480" height="720" loading="lazy" decoding="async" '
+            f'alt="迪丽热巴 #{p["rank"]}"></a>'
+        )
+
+    html = f"""<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>迪丽热巴 · 统一比例精选画廊</title>
+<meta name="description" content="迪丽热巴高清写真与红毯大片精选画廊，共 {n} 张，统一面部与人物比例、统一高调棚拍风格。">
+<meta property="og:title" content="迪丽热巴 · 统一比例精选画廊">
+<meta property="og:description" content="精选 {n} 张高清写真与时尚大片，统一面部与人物构图比例。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{og_img}">
+<style>
+:root{{--bg:#0d0b10;--card:#1c1824;--text:#f2eee8;--muted:#9a93a5;--gold:#d8b16a;--gold-soft:rgba(216,177,106,.16)}}
+*{{box-sizing:border-box}}
+html{{scroll-behavior:smooth}}
+body{{margin:0;background:radial-gradient(1200px 500px at 50% -100px,rgba(216,177,106,.09),transparent 60%),var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC",sans-serif;-webkit-font-smoothing:antialiased}}
+header{{padding:54px 20px 24px;text-align:center}}
+.kicker{{display:inline-block;font-size:12px;letter-spacing:.38em;text-indent:.38em;color:var(--gold);margin-bottom:14px;text-transform:uppercase}}
+h1{{margin:0;font-size:clamp(28px,5.6vw,48px);font-weight:650;letter-spacing:.06em}}
+.sub{{margin:12px auto 0;max-width:640px;color:var(--muted);font-size:14px;line-height:1.8}}
+.stats{{display:flex;justify-content:center;gap:28px;margin-top:22px}}
+.stat b{{display:block;color:var(--gold);font-size:24px}}
+.stat span{{font-size:12px;color:var(--muted)}}
+.toolbar{{position:sticky;top:0;z-index:20;display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:12px 16px;background:rgba(13,11,16,.84);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}}
+.chip{{border:1px solid rgba(255,255,255,.12);background:transparent;color:var(--muted);padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;transition:all .2s ease}}
+.chip:hover{{color:var(--text);border-color:rgba(216,177,106,.5)}}
+.chip.active{{background:var(--gold-soft);border-color:var(--gold);color:var(--gold)}}
+.gallery{{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;padding:22px clamp(14px,3vw,36px) 44px;max-width:1720px;margin:0 auto}}
+@media(max-width:640px){{.gallery{{grid-template-columns:repeat(2,1fr);gap:10px;padding:14px 12px 30px}}}}
+.card{{position:relative;display:block;border-radius:14px;overflow:hidden;background:var(--card);box-shadow:0 3px 14px rgba(0,0,0,.38);transition:transform .28s ease;text-decoration:none}}
+.card:hover{{transform:translateY(-3px)}}
+.card img{{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;display:block;background:#17131d}}
+.badge{{position:absolute;left:10px;top:10px;z-index:2;background:rgba(10,8,14,.68);border:1px solid rgba(255,255,255,.1);padding:4px 10px;border-radius:999px;font-size:11px;color:var(--text)}}
+.badge .score{{color:var(--gold)}}
+.lightbox{{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;background:rgba(8,6,11,.94);touch-action:pan-y}}
+.lightbox.open{{display:flex}}
+.lightbox img{{max-width:min(94vw,1024px);max-height:86vh;border-radius:10px;box-shadow:0 12px 40px rgba(0,0,0,.6)}}
+.lb-meta{{position:fixed;left:0;right:0;bottom:20px;text-align:center;color:var(--muted);font-size:13px}}
+.lb-btn{{position:fixed;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:rgba(20,17,26,.75);color:var(--text);font-size:18px;cursor:pointer}}
+.lb-prev{{left:18px}}.lb-next{{right:18px}}.lb-close{{top:18px;right:18px;transform:none}}
+footer{{padding:30px 20px 44px;text-align:center;color:var(--muted);font-size:12px}}
+</style>
+</head>
+<body>
+<header>
+  <span class="kicker">Dilraba Dilmurat · Curated Studio Edition v2</span>
+  <h1>迪丽热巴 · 统一比例精选画廊</h1>
+  <p class="sub">精选公开写真、红毯与时尚大片。经六重定量筛选、双闸门去重与统一几何构图抠图修图，全库保持一致的面部与人物比例（1024×1536）。</p>
+  <div class="stats">
+    <div class="stat"><b>{n}</b><span>精选作品</span></div>
+    <div class="stat"><b>{top_score}</b><span>最高评分</span></div>
+    <div class="stat"><b>{updated}</b><span>更新</span></div>
+  </div>
+</header>
+<nav class="toolbar">
+  <button class="chip active" data-min="0">全部 ({n})</button>
+  <button class="chip" data-min="9.4">殿堂 9.4+ ({c94})</button>
+  <button class="chip" data-min="9.0">精选 9.0+ ({c90})</button>
+  <button class="chip" data-min="8.6">优质 8.6+ ({c86})</button>
+</nav>
+<main class="gallery" id="gallery">{"".join(cards)}</main>
+<div class="lightbox" id="lightbox">
+  <img id="lb-img" alt="">
+  <div class="lb-meta" id="lb-meta"></div>
+  <button class="lb-btn lb-prev" id="lb-prev" aria-label="上一张">&#10094;</button>
+  <button class="lb-btn lb-next" id="lb-next" aria-label="下一张">&#10095;</button>
+  <button class="lb-btn lb-close" id="lb-close" aria-label="关闭">&#10005;</button>
+</div>
+<footer>共 {n} 张 · 统一面部与人物比例 · Curated Studio Edition v2</footer>
+<script>
+const all=[...document.querySelectorAll('.card')];let vis=all,cur=-1,tx=0;
+const lb=document.getElementById('lightbox'),lbi=document.getElementById('lb-img'),lbm=document.getElementById('lb-meta');
+function preload(i){{if(!vis.length)return;const im=new Image();im.src=vis[(i+vis.length)%vis.length].href;}}
+function show(i){{if(!vis.length)return;cur=(i+vis.length)%vis.length;const c=vis[cur];lbi.src=c.href;lbm.textContent=`#${{c.dataset.rank}} / ${{vis.length}} · 评分 ${{c.dataset.score}} · ${{c.dataset.meta}}`;lb.classList.add('open');preload(cur+1);preload(cur-1);}}
+all.forEach(c=>c.onclick=e=>{{e.preventDefault();show(vis.indexOf(c));}});
+document.getElementById('lb-prev').onclick=()=>show(cur-1);
+document.getElementById('lb-next').onclick=()=>show(cur+1);
+document.getElementById('lb-close').onclick=()=>lb.classList.remove('open');
+lb.onclick=e=>{{if(e.target===lb)lb.classList.remove('open');}};
+lb.ontouchstart=e=>{{tx=e.touches[0].clientX;}};
+lb.ontouchend=e=>{{const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>45)show(dx>0?cur-1:cur+1);}};
+document.onkeydown=e=>{{if(!lb.classList.contains('open'))return;if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);if(e.key==='Escape')lb.classList.remove('open');}};
+document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');const min=+b.dataset.min;vis=[];all.forEach(c=>{{const ok=+c.dataset.score>=min;c.style.display=ok?'':'none';if(ok)vis.push(c);}});}});
+</script>
+</body>
+</html>
+"""
+    (ROOT / "index.html").write_text(html, encoding="utf-8")
+    print(f"Built index.html ({n} cards)")
+
+
+if __name__ == "__main__":
+    build()
