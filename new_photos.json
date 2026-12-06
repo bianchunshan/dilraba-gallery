@@ -12,7 +12,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.5147,
-    "caption": "迪丽热巴 · 精选棚拍 #001"
+    "caption": "迪丽热巴 · 精选棚拍 #001",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 410
   },
   {
     "rank": 2,
@@ -27,7 +30,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5683,
-    "caption": "迪丽热巴 · 精选棚拍 #002"
+    "caption": "迪丽热巴 · 精选棚拍 #002",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 409
   },
   {
     "rank": 3,
@@ -42,7 +48,10 @@
     "headroom": 0.0645,
     "person_h": 0.9355,
     "person_area": 0.55,
-    "caption": "迪丽热巴 · 精选棚拍 #003"
+    "caption": "迪丽热巴 · 精选棚拍 #003",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 408
   },
   {
     "rank": 4,
@@ -57,7 +66,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5971,
-    "caption": "迪丽热巴 · 精选棚拍 #004"
+    "caption": "迪丽热巴 · 精选棚拍 #004",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 407
   },
   {
     "rank": 5,
@@ -72,7 +84,10 @@
     "headroom": 0.0723,
     "person_h": 0.9277,
     "person_area": 0.5507,
-    "caption": "迪丽热巴 · 精选棚拍 #005"
+    "caption": "迪丽热巴 · 精选棚拍 #005",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 406
   },
   {
     "rank": 6,
@@ -87,7 +102,10 @@
     "headroom": 0.0514,
     "person_h": 0.9486,
     "person_area": 0.4291,
-    "caption": "迪丽热巴 · 精选棚拍 #006"
+    "caption": "迪丽热巴 · 精选棚拍 #006",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 210
   },
   {
     "rank": 7,
@@ -102,7 +120,10 @@
     "headroom": 0.1009,
     "person_h": 0.8991,
     "person_area": 0.4921,
-    "caption": "迪丽热巴 · 精选棚拍 #007"
+    "caption": "迪丽热巴 · 精选棚拍 #007",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 209
   },
   {
     "rank": 8,
@@ -117,7 +138,10 @@
     "headroom": 0.112,
     "person_h": 0.888,
     "person_area": 0.4021,
-    "caption": "迪丽热巴 · 精选棚拍 #008"
+    "caption": "迪丽热巴 · 精选棚拍 #008",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 208
   },
   {
     "rank": 9,
@@ -132,7 +156,10 @@
     "headroom": 0.0651,
     "person_h": 0.9349,
     "person_area": 0.59,
-    "caption": "迪丽热巴 · 精选棚拍 #009"
+    "caption": "迪丽热巴 · 精选棚拍 #009",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 405
   },
   {
     "rank": 10,
@@ -147,7 +174,10 @@
     "headroom": 0.069,
     "person_h": 0.931,
     "person_area": 0.4229,
-    "caption": "迪丽热巴 · 精选棚拍 #010"
+    "caption": "迪丽热巴 · 精选棚拍 #010",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 207
   },
   {
     "rank": 11,
@@ -162,7 +192,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.7133,
-    "caption": "迪丽热巴 · 精选棚拍 #011"
+    "caption": "迪丽热巴 · 精选棚拍 #011",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 404
   },
   {
     "rank": 12,
@@ -177,7 +210,10 @@
     "headroom": 0.0788,
     "person_h": 0.9212,
     "person_area": 0.5877,
-    "caption": "迪丽热巴 · 精选棚拍 #012"
+    "caption": "迪丽热巴 · 精选棚拍 #012",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 206
   },
   {
     "rank": 13,
@@ -192,7 +228,10 @@
     "headroom": 0.1029,
     "person_h": 0.8971,
     "person_area": 0.4629,
-    "caption": "迪丽热巴 · 精选棚拍 #013"
+    "caption": "迪丽热巴 · 精选棚拍 #013",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 205
   },
   {
     "rank": 14,
@@ -207,7 +246,10 @@
     "headroom": 0.1016,
     "person_h": 0.8984,
     "person_area": 0.5386,
-    "caption": "迪丽热巴 · 精选棚拍 #014"
+    "caption": "迪丽热巴 · 精选棚拍 #014",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 403
   },
   {
     "rank": 15,
@@ -222,7 +264,10 @@
     "headroom": 0.0527,
     "person_h": 0.9473,
     "person_area": 0.5332,
-    "caption": "迪丽热巴 · 精选棚拍 #015"
+    "caption": "迪丽热巴 · 精选棚拍 #015",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 204
   },
   {
     "rank": 16,
@@ -237,7 +282,10 @@
     "headroom": 0.0391,
     "person_h": 0.9609,
     "person_area": 0.5826,
-    "caption": "迪丽热巴 · 精选棚拍 #016"
+    "caption": "迪丽热巴 · 精选棚拍 #016",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 402
   },
   {
     "rank": 17,
@@ -252,7 +300,10 @@
     "headroom": 0.1126,
     "person_h": 0.8874,
     "person_area": 0.4574,
-    "caption": "迪丽热巴 · 精选棚拍 #017"
+    "caption": "迪丽热巴 · 精选棚拍 #017",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 203
   },
   {
     "rank": 18,
@@ -267,7 +318,10 @@
     "headroom": 0.0514,
     "person_h": 0.9486,
     "person_area": 0.5961,
-    "caption": "迪丽热巴 · 精选棚拍 #018"
+    "caption": "迪丽热巴 · 精选棚拍 #018",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 401
   },
   {
     "rank": 19,
@@ -282,7 +336,10 @@
     "headroom": 0.0866,
     "person_h": 0.9134,
     "person_area": 0.5977,
-    "caption": "迪丽热巴 · 精选棚拍 #019"
+    "caption": "迪丽热巴 · 精选棚拍 #019",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 202
   },
   {
     "rank": 20,
@@ -297,7 +354,10 @@
     "headroom": 0.1159,
     "person_h": 0.8841,
     "person_area": 0.6474,
-    "caption": "迪丽热巴 · 精选棚拍 #020"
+    "caption": "迪丽热巴 · 精选棚拍 #020",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 201
   },
   {
     "rank": 21,
@@ -312,7 +372,10 @@
     "headroom": 0.1003,
     "person_h": 0.8997,
     "person_area": 0.553,
-    "caption": "迪丽热巴 · 精选棚拍 #021"
+    "caption": "迪丽热巴 · 精选棚拍 #021",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 400
   },
   {
     "rank": 22,
@@ -327,7 +390,10 @@
     "headroom": 0.099,
     "person_h": 0.901,
     "person_area": 0.5375,
-    "caption": "迪丽热巴 · 精选棚拍 #022"
+    "caption": "迪丽热巴 · 精选棚拍 #022",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 200
   },
   {
     "rank": 23,
@@ -342,7 +408,10 @@
     "headroom": 0.0514,
     "person_h": 0.9486,
     "person_area": 0.5409,
-    "caption": "迪丽热巴 · 精选棚拍 #023"
+    "caption": "迪丽热巴 · 精选棚拍 #023",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 199
   },
   {
     "rank": 24,
@@ -357,7 +426,10 @@
     "headroom": 0.1022,
     "person_h": 0.8978,
     "person_area": 0.5037,
-    "caption": "迪丽热巴 · 精选棚拍 #024"
+    "caption": "迪丽热巴 · 精选棚拍 #024",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 399
   },
   {
     "rank": 25,
@@ -372,7 +444,10 @@
     "headroom": 0.1133,
     "person_h": 0.8867,
     "person_area": 0.5688,
-    "caption": "迪丽热巴 · 精选棚拍 #025"
+    "caption": "迪丽热巴 · 精选棚拍 #025",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 198
   },
   {
     "rank": 26,
@@ -387,7 +462,10 @@
     "headroom": 0.0846,
     "person_h": 0.9154,
     "person_area": 0.4968,
-    "caption": "迪丽热巴 · 精选棚拍 #026"
+    "caption": "迪丽热巴 · 精选棚拍 #026",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 398
   },
   {
     "rank": 27,
@@ -402,7 +480,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.5113,
-    "caption": "迪丽热巴 · 精选棚拍 #027"
+    "caption": "迪丽热巴 · 精选棚拍 #027",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 197
   },
   {
     "rank": 28,
@@ -417,7 +498,10 @@
     "headroom": 0.1146,
     "person_h": 0.8854,
     "person_area": 0.3912,
-    "caption": "迪丽热巴 · 精选棚拍 #028"
+    "caption": "迪丽热巴 · 精选棚拍 #028",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 196
   },
   {
     "rank": 29,
@@ -432,7 +516,10 @@
     "headroom": 0.0736,
     "person_h": 0.9264,
     "person_area": 0.5009,
-    "caption": "迪丽热巴 · 精选棚拍 #029"
+    "caption": "迪丽热巴 · 精选棚拍 #029",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 195
   },
   {
     "rank": 30,
@@ -447,7 +534,10 @@
     "headroom": 0.0977,
     "person_h": 0.9023,
     "person_area": 0.5257,
-    "caption": "迪丽热巴 · 精选棚拍 #030"
+    "caption": "迪丽热巴 · 精选棚拍 #030",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 397
   },
   {
     "rank": 31,
@@ -462,7 +552,10 @@
     "headroom": 0.0404,
     "person_h": 0.9596,
     "person_area": 0.5253,
-    "caption": "迪丽热巴 · 精选棚拍 #031"
+    "caption": "迪丽热巴 · 精选棚拍 #031",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 194
   },
   {
     "rank": 32,
@@ -477,7 +570,10 @@
     "headroom": 0.1146,
     "person_h": 0.8854,
     "person_area": 0.5928,
-    "caption": "迪丽热巴 · 精选棚拍 #032"
+    "caption": "迪丽热巴 · 精选棚拍 #032",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 396
   },
   {
     "rank": 33,
@@ -492,7 +588,10 @@
     "headroom": 0.0827,
     "person_h": 0.9173,
     "person_area": 0.5357,
-    "caption": "迪丽热巴 · 精选棚拍 #033"
+    "caption": "迪丽热巴 · 精选棚拍 #033",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 395
   },
   {
     "rank": 34,
@@ -507,7 +606,10 @@
     "headroom": 0.082,
     "person_h": 0.918,
     "person_area": 0.5001,
-    "caption": "迪丽热巴 · 精选棚拍 #034"
+    "caption": "迪丽热巴 · 精选棚拍 #034",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 193
   },
   {
     "rank": 35,
@@ -522,7 +624,10 @@
     "headroom": 0.1185,
     "person_h": 0.8815,
     "person_area": 0.452,
-    "caption": "迪丽热巴 · 精选棚拍 #035"
+    "caption": "迪丽热巴 · 精选棚拍 #035",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 192
   },
   {
     "rank": 36,
@@ -537,7 +642,10 @@
     "headroom": 0.0781,
     "person_h": 0.9219,
     "person_area": 0.4378,
-    "caption": "迪丽热巴 · 精选棚拍 #036"
+    "caption": "迪丽热巴 · 精选棚拍 #036",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 191
   },
   {
     "rank": 37,
@@ -552,7 +660,10 @@
     "headroom": 0.0534,
     "person_h": 0.9466,
     "person_area": 0.5312,
-    "caption": "迪丽热巴 · 精选棚拍 #037"
+    "caption": "迪丽热巴 · 精选棚拍 #037",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 394
   },
   {
     "rank": 38,
@@ -567,7 +678,10 @@
     "headroom": 0.0918,
     "person_h": 0.9082,
     "person_area": 0.4113,
-    "caption": "迪丽热巴 · 精选棚拍 #038"
+    "caption": "迪丽热巴 · 精选棚拍 #038",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 190
   },
   {
     "rank": 39,
@@ -582,7 +696,10 @@
     "headroom": 0.0983,
     "person_h": 0.9017,
     "person_area": 0.5141,
-    "caption": "迪丽热巴 · 精选棚拍 #039"
+    "caption": "迪丽热巴 · 精选棚拍 #039",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 393
   },
   {
     "rank": 40,
@@ -597,7 +714,10 @@
     "headroom": 0.1165,
     "person_h": 0.8835,
     "person_area": 0.4721,
-    "caption": "迪丽热巴 · 精选棚拍 #040"
+    "caption": "迪丽热巴 · 精选棚拍 #040",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 189
   },
   {
     "rank": 41,
@@ -612,7 +732,10 @@
     "headroom": 0.1003,
     "person_h": 0.8997,
     "person_area": 0.5139,
-    "caption": "迪丽热巴 · 精选棚拍 #041"
+    "caption": "迪丽热巴 · 精选棚拍 #041",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 188
   },
   {
     "rank": 42,
@@ -627,7 +750,10 @@
     "headroom": 0.0755,
     "person_h": 0.9245,
     "person_area": 0.6106,
-    "caption": "迪丽热巴 · 精选棚拍 #042"
+    "caption": "迪丽热巴 · 精选棚拍 #042",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 392
   },
   {
     "rank": 43,
@@ -642,7 +768,10 @@
     "headroom": 0.0755,
     "person_h": 0.9245,
     "person_area": 0.4224,
-    "caption": "迪丽热巴 · 精选棚拍 #043"
+    "caption": "迪丽热巴 · 精选棚拍 #043",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 187
   },
   {
     "rank": 44,
@@ -657,7 +786,10 @@
     "headroom": 0.0918,
     "person_h": 0.9082,
     "person_area": 0.5006,
-    "caption": "迪丽热巴 · 精选棚拍 #044"
+    "caption": "迪丽热巴 · 精选棚拍 #044",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 186
   },
   {
     "rank": 45,
@@ -672,7 +804,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.4258,
-    "caption": "迪丽热巴 · 精选棚拍 #045"
+    "caption": "迪丽热巴 · 精选棚拍 #045",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 391
   },
   {
     "rank": 46,
@@ -687,7 +822,10 @@
     "headroom": 0.0957,
     "person_h": 0.9043,
     "person_area": 0.5289,
-    "caption": "迪丽热巴 · 精选棚拍 #046"
+    "caption": "迪丽热巴 · 精选棚拍 #046",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 185
   },
   {
     "rank": 47,
@@ -702,7 +840,10 @@
     "headroom": 0.0514,
     "person_h": 0.9486,
     "person_area": 0.5608,
-    "caption": "迪丽热巴 · 精选棚拍 #047"
+    "caption": "迪丽热巴 · 精选棚拍 #047",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 390
   },
   {
     "rank": 48,
@@ -717,7 +858,10 @@
     "headroom": 0.0742,
     "person_h": 0.9258,
     "person_area": 0.4795,
-    "caption": "迪丽热巴 · 精选棚拍 #048"
+    "caption": "迪丽热巴 · 精选棚拍 #048",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 184
   },
   {
     "rank": 49,
@@ -732,7 +876,10 @@
     "headroom": 0.0553,
     "person_h": 0.9447,
     "person_area": 0.5239,
-    "caption": "迪丽热巴 · 精选棚拍 #049"
+    "caption": "迪丽热巴 · 精选棚拍 #049",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 389
   },
   {
     "rank": 50,
@@ -747,7 +894,10 @@
     "headroom": 0.1185,
     "person_h": 0.8815,
     "person_area": 0.5299,
-    "caption": "迪丽热巴 · 精选棚拍 #050"
+    "caption": "迪丽热巴 · 精选棚拍 #050",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 183
   },
   {
     "rank": 51,
@@ -762,7 +912,10 @@
     "headroom": 0.041,
     "person_h": 0.959,
     "person_area": 0.447,
-    "caption": "迪丽热巴 · 精选棚拍 #051"
+    "caption": "迪丽热巴 · 精选棚拍 #051",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 300
   },
   {
     "rank": 52,
@@ -777,7 +930,10 @@
     "headroom": 0.1113,
     "person_h": 0.8887,
     "person_area": 0.4913,
-    "caption": "迪丽热巴 · 精选棚拍 #052"
+    "caption": "迪丽热巴 · 精选棚拍 #052",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 299
   },
   {
     "rank": 53,
@@ -792,7 +948,10 @@
     "headroom": 0.1029,
     "person_h": 0.8971,
     "person_area": 0.4468,
-    "caption": "迪丽热巴 · 精选棚拍 #053"
+    "caption": "迪丽热巴 · 精选棚拍 #053",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 182
   },
   {
     "rank": 54,
@@ -807,7 +966,10 @@
     "headroom": 0.0931,
     "person_h": 0.9069,
     "person_area": 0.614,
-    "caption": "迪丽热巴 · 精选棚拍 #054"
+    "caption": "迪丽热巴 · 精选棚拍 #054",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 388
   },
   {
     "rank": 55,
@@ -822,7 +984,10 @@
     "headroom": 0.0677,
     "person_h": 0.9323,
     "person_area": 0.6153,
-    "caption": "迪丽热巴 · 精选棚拍 #055"
+    "caption": "迪丽热巴 · 精选棚拍 #055",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 181
   },
   {
     "rank": 56,
@@ -837,7 +1002,10 @@
     "headroom": 0.0599,
     "person_h": 0.9401,
     "person_area": 0.4116,
-    "caption": "迪丽热巴 · 精选棚拍 #056"
+    "caption": "迪丽热巴 · 精选棚拍 #056",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 387
   },
   {
     "rank": 57,
@@ -852,7 +1020,10 @@
     "headroom": 0.0534,
     "person_h": 0.9466,
     "person_area": 0.4371,
-    "caption": "迪丽热巴 · 精选棚拍 #057"
+    "caption": "迪丽热巴 · 精选棚拍 #057",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 180
   },
   {
     "rank": 58,
@@ -867,7 +1038,10 @@
     "headroom": 0.0814,
     "person_h": 0.9186,
     "person_area": 0.5319,
-    "caption": "迪丽热巴 · 精选棚拍 #058"
+    "caption": "迪丽热巴 · 精选棚拍 #058",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 298
   },
   {
     "rank": 59,
@@ -882,7 +1056,10 @@
     "headroom": 0.0703,
     "person_h": 0.9297,
     "person_area": 0.5458,
-    "caption": "迪丽热巴 · 精选棚拍 #059"
+    "caption": "迪丽热巴 · 精选棚拍 #059",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 179
   },
   {
     "rank": 60,
@@ -897,7 +1074,10 @@
     "headroom": 0.1022,
     "person_h": 0.8978,
     "person_area": 0.4519,
-    "caption": "迪丽热巴 · 精选棚拍 #060"
+    "caption": "迪丽热巴 · 精选棚拍 #060",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 178
   },
   {
     "rank": 61,
@@ -912,7 +1092,10 @@
     "headroom": 0.1061,
     "person_h": 0.8939,
     "person_area": 0.5332,
-    "caption": "迪丽热巴 · 精选棚拍 #061"
+    "caption": "迪丽热巴 · 精选棚拍 #061",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 386
   },
   {
     "rank": 62,
@@ -927,7 +1110,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5138,
-    "caption": "迪丽热巴 · 精选棚拍 #062"
+    "caption": "迪丽热巴 · 精选棚拍 #062",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 385
   },
   {
     "rank": 63,
@@ -942,7 +1128,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.3779,
-    "caption": "迪丽热巴 · 精选棚拍 #063"
+    "caption": "迪丽热巴 · 精选棚拍 #063",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 177
   },
   {
     "rank": 64,
@@ -957,7 +1146,10 @@
     "headroom": 0.1185,
     "person_h": 0.8815,
     "person_area": 0.4278,
-    "caption": "迪丽热巴 · 精选棚拍 #064"
+    "caption": "迪丽热巴 · 精选棚拍 #064",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 297
   },
   {
     "rank": 65,
@@ -972,7 +1164,10 @@
     "headroom": 0.1061,
     "person_h": 0.8939,
     "person_area": 0.4884,
-    "caption": "迪丽热巴 · 精选棚拍 #065"
+    "caption": "迪丽热巴 · 精选棚拍 #065",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 296
   },
   {
     "rank": 66,
@@ -987,7 +1182,10 @@
     "headroom": 0.1081,
     "person_h": 0.8919,
     "person_area": 0.3897,
-    "caption": "迪丽热巴 · 精选棚拍 #066"
+    "caption": "迪丽热巴 · 精选棚拍 #066",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 176
   },
   {
     "rank": 67,
@@ -1002,7 +1200,10 @@
     "headroom": 0.1165,
     "person_h": 0.8835,
     "person_area": 0.4088,
-    "caption": "迪丽热巴 · 精选棚拍 #067"
+    "caption": "迪丽热巴 · 精选棚拍 #067",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 175
   },
   {
     "rank": 68,
@@ -1017,7 +1218,10 @@
     "headroom": 0.0703,
     "person_h": 0.9297,
     "person_area": 0.7416,
-    "caption": "迪丽热巴 · 精选棚拍 #068"
+    "caption": "迪丽热巴 · 精选棚拍 #068",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 384
   },
   {
     "rank": 69,
@@ -1032,7 +1236,10 @@
     "headroom": 0.0814,
     "person_h": 0.9186,
     "person_area": 0.5441,
-    "caption": "迪丽热巴 · 精选棚拍 #069"
+    "caption": "迪丽热巴 · 精选棚拍 #069",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 174
   },
   {
     "rank": 70,
@@ -1047,7 +1254,10 @@
     "headroom": 0.0514,
     "person_h": 0.9486,
     "person_area": 0.6487,
-    "caption": "迪丽热巴 · 精选棚拍 #070"
+    "caption": "迪丽热巴 · 精选棚拍 #070",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 383
   },
   {
     "rank": 71,
@@ -1062,7 +1272,10 @@
     "headroom": 0.0833,
     "person_h": 0.9167,
     "person_area": 0.4099,
-    "caption": "迪丽热巴 · 精选棚拍 #071"
+    "caption": "迪丽热巴 · 精选棚拍 #071",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 295
   },
   {
     "rank": 72,
@@ -1077,7 +1290,10 @@
     "headroom": 0.0918,
     "person_h": 0.9082,
     "person_area": 0.5218,
-    "caption": "迪丽热巴 · 精选棚拍 #072"
+    "caption": "迪丽热巴 · 精选棚拍 #072",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 173
   },
   {
     "rank": 73,
@@ -1092,7 +1308,10 @@
     "headroom": 0.0514,
     "person_h": 0.9486,
     "person_area": 0.4132,
-    "caption": "迪丽热巴 · 精选棚拍 #073"
+    "caption": "迪丽热巴 · 精选棚拍 #073",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 382
   },
   {
     "rank": 74,
@@ -1107,7 +1326,10 @@
     "headroom": 0.0358,
     "person_h": 0.9642,
     "person_area": 0.4967,
-    "caption": "迪丽热巴 · 精选棚拍 #074"
+    "caption": "迪丽热巴 · 精选棚拍 #074",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 172
   },
   {
     "rank": 75,
@@ -1122,7 +1344,10 @@
     "headroom": 0.097,
     "person_h": 0.903,
     "person_area": 0.4332,
-    "caption": "迪丽热巴 · 精选棚拍 #075"
+    "caption": "迪丽热巴 · 精选棚拍 #075",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 381
   },
   {
     "rank": 76,
@@ -1137,7 +1362,10 @@
     "headroom": 0.0911,
     "person_h": 0.9089,
     "person_area": 0.5585,
-    "caption": "迪丽热巴 · 精选棚拍 #076"
+    "caption": "迪丽热巴 · 精选棚拍 #076",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 171
   },
   {
     "rank": 77,
@@ -1152,7 +1380,10 @@
     "headroom": 0.1133,
     "person_h": 0.8867,
     "person_area": 0.4905,
-    "caption": "迪丽热巴 · 精选棚拍 #077"
+    "caption": "迪丽热巴 · 精选棚拍 #077",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 294
   },
   {
     "rank": 78,
@@ -1167,7 +1398,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.4102,
-    "caption": "迪丽热巴 · 精选棚拍 #078"
+    "caption": "迪丽热巴 · 精选棚拍 #078",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 170
   },
   {
     "rank": 79,
@@ -1182,7 +1416,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.5084,
-    "caption": "迪丽热巴 · 精选棚拍 #079"
+    "caption": "迪丽热巴 · 精选棚拍 #079",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 293
   },
   {
     "rank": 80,
@@ -1197,7 +1434,10 @@
     "headroom": 0.0384,
     "person_h": 0.9616,
     "person_area": 0.6282,
-    "caption": "迪丽热巴 · 精选棚拍 #080"
+    "caption": "迪丽热巴 · 精选棚拍 #080",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 380
   },
   {
     "rank": 81,
@@ -1212,7 +1452,10 @@
     "headroom": 0.0872,
     "person_h": 0.9128,
     "person_area": 0.5125,
-    "caption": "迪丽热巴 · 精选棚拍 #081"
+    "caption": "迪丽热巴 · 精选棚拍 #081",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 169
   },
   {
     "rank": 82,
@@ -1227,7 +1470,10 @@
     "headroom": 0.0957,
     "person_h": 0.9043,
     "person_area": 0.5249,
-    "caption": "迪丽热巴 · 精选棚拍 #082"
+    "caption": "迪丽热巴 · 精选棚拍 #082",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 168
   },
   {
     "rank": 83,
@@ -1242,7 +1488,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.5408,
-    "caption": "迪丽热巴 · 精选棚拍 #083"
+    "caption": "迪丽热巴 · 精选棚拍 #083",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 379
   },
   {
     "rank": 84,
@@ -1257,7 +1506,10 @@
     "headroom": 0.0964,
     "person_h": 0.9036,
     "person_area": 0.4932,
-    "caption": "迪丽热巴 · 精选棚拍 #084"
+    "caption": "迪丽热巴 · 精选棚拍 #084",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 292
   },
   {
     "rank": 85,
@@ -1272,7 +1524,10 @@
     "headroom": 0.0768,
     "person_h": 0.9232,
     "person_area": 0.4459,
-    "caption": "迪丽热巴 · 精选棚拍 #085"
+    "caption": "迪丽热巴 · 精选棚拍 #085",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 167
   },
   {
     "rank": 86,
@@ -1287,7 +1542,10 @@
     "headroom": 0.0794,
     "person_h": 0.9206,
     "person_area": 0.6891,
-    "caption": "迪丽热巴 · 精选棚拍 #086"
+    "caption": "迪丽热巴 · 精选棚拍 #086",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 166
   },
   {
     "rank": 87,
@@ -1302,7 +1560,10 @@
     "headroom": 0.0514,
     "person_h": 0.9486,
     "person_area": 0.4258,
-    "caption": "迪丽热巴 · 精选棚拍 #087"
+    "caption": "迪丽热巴 · 精选棚拍 #087",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 378
   },
   {
     "rank": 88,
@@ -1317,7 +1578,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.5234,
-    "caption": "迪丽热巴 · 精选棚拍 #088"
+    "caption": "迪丽热巴 · 精选棚拍 #088",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 165
   },
   {
     "rank": 89,
@@ -1332,7 +1596,10 @@
     "headroom": 0.084,
     "person_h": 0.916,
     "person_area": 0.5864,
-    "caption": "迪丽热巴 · 精选棚拍 #089"
+    "caption": "迪丽热巴 · 精选棚拍 #089",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 377
   },
   {
     "rank": 90,
@@ -1347,7 +1614,10 @@
     "headroom": 0.0931,
     "person_h": 0.9069,
     "person_area": 0.573,
-    "caption": "迪丽热巴 · 精选棚拍 #090"
+    "caption": "迪丽热巴 · 精选棚拍 #090",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 291
   },
   {
     "rank": 91,
@@ -1362,7 +1632,10 @@
     "headroom": 0.0918,
     "person_h": 0.9082,
     "person_area": 0.5428,
-    "caption": "迪丽热巴 · 精选棚拍 #091"
+    "caption": "迪丽热巴 · 精选棚拍 #091",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 164
   },
   {
     "rank": 92,
@@ -1377,7 +1650,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.6343,
-    "caption": "迪丽热巴 · 精选棚拍 #092"
+    "caption": "迪丽热巴 · 精选棚拍 #092",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 290
   },
   {
     "rank": 93,
@@ -1392,7 +1668,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.5896,
-    "caption": "迪丽热巴 · 精选棚拍 #093"
+    "caption": "迪丽热巴 · 精选棚拍 #093",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 163
   },
   {
     "rank": 94,
@@ -1407,7 +1686,10 @@
     "headroom": 0.1139,
     "person_h": 0.8861,
     "person_area": 0.5733,
-    "caption": "迪丽热巴 · 精选棚拍 #094"
+    "caption": "迪丽热巴 · 精选棚拍 #094",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 376
   },
   {
     "rank": 95,
@@ -1422,7 +1704,10 @@
     "headroom": 0.0384,
     "person_h": 0.9616,
     "person_area": 0.6351,
-    "caption": "迪丽热巴 · 精选棚拍 #095"
+    "caption": "迪丽热巴 · 精选棚拍 #095",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 162
   },
   {
     "rank": 96,
@@ -1437,7 +1722,10 @@
     "headroom": 0.0514,
     "person_h": 0.9486,
     "person_area": 0.7427,
-    "caption": "迪丽热巴 · 精选棚拍 #096"
+    "caption": "迪丽热巴 · 精选棚拍 #096",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 375
   },
   {
     "rank": 97,
@@ -1452,7 +1740,10 @@
     "headroom": 0.0599,
     "person_h": 0.9401,
     "person_area": 0.5207,
-    "caption": "迪丽热巴 · 精选棚拍 #097"
+    "caption": "迪丽热巴 · 精选棚拍 #097",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 374
   },
   {
     "rank": 98,
@@ -1467,7 +1758,10 @@
     "headroom": 0.0553,
     "person_h": 0.9447,
     "person_area": 0.5386,
-    "caption": "迪丽热巴 · 精选棚拍 #098"
+    "caption": "迪丽热巴 · 精选棚拍 #098",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 289
   },
   {
     "rank": 99,
@@ -1482,7 +1776,10 @@
     "headroom": 0.1087,
     "person_h": 0.8913,
     "person_area": 0.562,
-    "caption": "迪丽热巴 · 精选棚拍 #099"
+    "caption": "迪丽热巴 · 精选棚拍 #099",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 161
   },
   {
     "rank": 100,
@@ -1497,7 +1794,10 @@
     "headroom": 0.0931,
     "person_h": 0.9069,
     "person_area": 0.5115,
-    "caption": "迪丽热巴 · 精选棚拍 #100"
+    "caption": "迪丽热巴 · 精选棚拍 #100",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 160
   },
   {
     "rank": 101,
@@ -1512,7 +1812,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.5311,
-    "caption": "迪丽热巴 · 精选棚拍 #101"
+    "caption": "迪丽热巴 · 精选棚拍 #101",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 159
   },
   {
     "rank": 102,
@@ -1527,7 +1830,10 @@
     "headroom": 0.0807,
     "person_h": 0.9193,
     "person_area": 0.6095,
-    "caption": "迪丽热巴 · 精选棚拍 #102"
+    "caption": "迪丽热巴 · 精选棚拍 #102",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 158
   },
   {
     "rank": 103,
@@ -1542,7 +1848,10 @@
     "headroom": 0.1009,
     "person_h": 0.8991,
     "person_area": 0.4701,
-    "caption": "迪丽热巴 · 精选棚拍 #103"
+    "caption": "迪丽热巴 · 精选棚拍 #103",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 288
   },
   {
     "rank": 104,
@@ -1557,7 +1866,10 @@
     "headroom": 0.0514,
     "person_h": 0.9486,
     "person_area": 0.5543,
-    "caption": "迪丽热巴 · 精选棚拍 #104"
+    "caption": "迪丽热巴 · 精选棚拍 #104",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 373
   },
   {
     "rank": 105,
@@ -1572,7 +1884,10 @@
     "headroom": 0.1048,
     "person_h": 0.8952,
     "person_area": 0.4723,
-    "caption": "迪丽热巴 · 精选棚拍 #105"
+    "caption": "迪丽热巴 · 精选棚拍 #105",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 287
   },
   {
     "rank": 106,
@@ -1587,7 +1902,10 @@
     "headroom": 0.0658,
     "person_h": 0.9342,
     "person_area": 0.6717,
-    "caption": "迪丽热巴 · 精选棚拍 #106"
+    "caption": "迪丽热巴 · 精选棚拍 #106",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 372
   },
   {
     "rank": 107,
@@ -1602,7 +1920,10 @@
     "headroom": 0.097,
     "person_h": 0.903,
     "person_area": 0.5893,
-    "caption": "迪丽热巴 · 精选棚拍 #107"
+    "caption": "迪丽热巴 · 精选棚拍 #107",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 157
   },
   {
     "rank": 108,
@@ -1617,7 +1938,10 @@
     "headroom": 0.0957,
     "person_h": 0.9043,
     "person_area": 0.4456,
-    "caption": "迪丽热巴 · 精选棚拍 #108"
+    "caption": "迪丽热巴 · 精选棚拍 #108",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 156
   },
   {
     "rank": 109,
@@ -1632,7 +1956,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.7089,
-    "caption": "迪丽热巴 · 精选棚拍 #109"
+    "caption": "迪丽热巴 · 精选棚拍 #109",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 155
   },
   {
     "rank": 110,
@@ -1647,7 +1974,10 @@
     "headroom": 0.1081,
     "person_h": 0.8919,
     "person_area": 0.456,
-    "caption": "迪丽热巴 · 精选棚拍 #110"
+    "caption": "迪丽热巴 · 精选棚拍 #110",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 286
   },
   {
     "rank": 111,
@@ -1662,7 +1992,10 @@
     "headroom": 0.0898,
     "person_h": 0.9102,
     "person_area": 0.5326,
-    "caption": "迪丽热巴 · 精选棚拍 #111"
+    "caption": "迪丽热巴 · 精选棚拍 #111",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 371
   },
   {
     "rank": 112,
@@ -1677,7 +2010,10 @@
     "headroom": 0.0768,
     "person_h": 0.9232,
     "person_area": 0.5323,
-    "caption": "迪丽热巴 · 精选棚拍 #112"
+    "caption": "迪丽热巴 · 精选棚拍 #112",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 154
   },
   {
     "rank": 113,
@@ -1692,7 +2028,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5965,
-    "caption": "迪丽热巴 · 精选棚拍 #113"
+    "caption": "迪丽热巴 · 精选棚拍 #113",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 370
   },
   {
     "rank": 114,
@@ -1707,7 +2046,10 @@
     "headroom": 0.0592,
     "person_h": 0.9408,
     "person_area": 0.5565,
-    "caption": "迪丽热巴 · 精选棚拍 #114"
+    "caption": "迪丽热巴 · 精选棚拍 #114",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 153
   },
   {
     "rank": 115,
@@ -1722,7 +2064,10 @@
     "headroom": 0.041,
     "person_h": 0.959,
     "person_area": 0.5956,
-    "caption": "迪丽热巴 · 精选棚拍 #115"
+    "caption": "迪丽热巴 · 精选棚拍 #115",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 152
   },
   {
     "rank": 116,
@@ -1737,7 +2082,10 @@
     "headroom": 0.0417,
     "person_h": 0.9583,
     "person_area": 0.5789,
-    "caption": "迪丽热巴 · 精选棚拍 #116"
+    "caption": "迪丽热巴 · 精选棚拍 #116",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 285
   },
   {
     "rank": 117,
@@ -1752,7 +2100,10 @@
     "headroom": 0.1094,
     "person_h": 0.8906,
     "person_area": 0.3656,
-    "caption": "迪丽热巴 · 精选棚拍 #117"
+    "caption": "迪丽热巴 · 精选棚拍 #117",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 369
   },
   {
     "rank": 118,
@@ -1767,7 +2118,10 @@
     "headroom": 0.0384,
     "person_h": 0.9616,
     "person_area": 0.4985,
-    "caption": "迪丽热巴 · 精选棚拍 #118"
+    "caption": "迪丽热巴 · 精选棚拍 #118",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 284
   },
   {
     "rank": 119,
@@ -1782,7 +2136,10 @@
     "headroom": 0.1003,
     "person_h": 0.8997,
     "person_area": 0.5377,
-    "caption": "迪丽热巴 · 精选棚拍 #119"
+    "caption": "迪丽热巴 · 精选棚拍 #119",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 368
   },
   {
     "rank": 120,
@@ -1797,7 +2154,10 @@
     "headroom": 0.1048,
     "person_h": 0.8952,
     "person_area": 0.2868,
-    "caption": "迪丽热巴 · 精选棚拍 #120"
+    "caption": "迪丽热巴 · 精选棚拍 #120",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 151
   },
   {
     "rank": 121,
@@ -1812,7 +2172,10 @@
     "headroom": 0.0827,
     "person_h": 0.9173,
     "person_area": 0.3891,
-    "caption": "迪丽热巴 · 精选棚拍 #121"
+    "caption": "迪丽热巴 · 精选棚拍 #121",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 150
   },
   {
     "rank": 122,
@@ -1827,7 +2190,10 @@
     "headroom": 0.1022,
     "person_h": 0.8978,
     "person_area": 0.5609,
-    "caption": "迪丽热巴 · 精选棚拍 #122"
+    "caption": "迪丽热巴 · 精选棚拍 #122",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 367
   },
   {
     "rank": 123,
@@ -1842,7 +2208,10 @@
     "headroom": 0.0944,
     "person_h": 0.9056,
     "person_area": 0.558,
-    "caption": "迪丽热巴 · 精选棚拍 #123"
+    "caption": "迪丽热巴 · 精选棚拍 #123",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 149
   },
   {
     "rank": 124,
@@ -1857,7 +2226,10 @@
     "headroom": 0.0775,
     "person_h": 0.9225,
     "person_area": 0.5629,
-    "caption": "迪丽热巴 · 精选棚拍 #124"
+    "caption": "迪丽热巴 · 精选棚拍 #124",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 283
   },
   {
     "rank": 125,
@@ -1872,7 +2244,10 @@
     "headroom": 0.0859,
     "person_h": 0.9141,
     "person_area": 0.4075,
-    "caption": "迪丽热巴 · 精选棚拍 #125"
+    "caption": "迪丽热巴 · 精选棚拍 #125",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 148
   },
   {
     "rank": 126,
@@ -1887,7 +2262,10 @@
     "headroom": 0.0749,
     "person_h": 0.9251,
     "person_area": 0.4983,
-    "caption": "迪丽热巴 · 精选棚拍 #126"
+    "caption": "迪丽热巴 · 精选棚拍 #126",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 366
   },
   {
     "rank": 127,
@@ -1902,7 +2280,10 @@
     "headroom": 0.0833,
     "person_h": 0.9167,
     "person_area": 0.4833,
-    "caption": "迪丽热巴 · 精选棚拍 #127"
+    "caption": "迪丽热巴 · 精选棚拍 #127",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 147
   },
   {
     "rank": 128,
@@ -1917,7 +2298,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.688,
-    "caption": "迪丽热巴 · 精选棚拍 #128"
+    "caption": "迪丽热巴 · 精选棚拍 #128",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 146
   },
   {
     "rank": 129,
@@ -1932,7 +2316,10 @@
     "headroom": 0.0964,
     "person_h": 0.9036,
     "person_area": 0.4005,
-    "caption": "迪丽热巴 · 精选棚拍 #129"
+    "caption": "迪丽热巴 · 精选棚拍 #129",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 282
   },
   {
     "rank": 130,
@@ -1947,7 +2334,10 @@
     "headroom": 0.0892,
     "person_h": 0.9108,
     "person_area": 0.4581,
-    "caption": "迪丽热巴 · 精选棚拍 #130"
+    "caption": "迪丽热巴 · 精选棚拍 #130",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 365
   },
   {
     "rank": 131,
@@ -1962,7 +2352,10 @@
     "headroom": 0.1009,
     "person_h": 0.8991,
     "person_area": 0.5587,
-    "caption": "迪丽热巴 · 精选棚拍 #131"
+    "caption": "迪丽热巴 · 精选棚拍 #131",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 281
   },
   {
     "rank": 132,
@@ -1977,7 +2370,10 @@
     "headroom": 0.0684,
     "person_h": 0.9316,
     "person_area": 0.602,
-    "caption": "迪丽热巴 · 精选棚拍 #132"
+    "caption": "迪丽热巴 · 精选棚拍 #132",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 145
   },
   {
     "rank": 133,
@@ -1992,7 +2388,10 @@
     "headroom": 0.0514,
     "person_h": 0.9486,
     "person_area": 0.6492,
-    "caption": "迪丽热巴 · 精选棚拍 #133"
+    "caption": "迪丽热巴 · 精选棚拍 #133",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 364
   },
   {
     "rank": 134,
@@ -2007,7 +2406,10 @@
     "headroom": 0.0924,
     "person_h": 0.9076,
     "person_area": 0.5497,
-    "caption": "迪丽热巴 · 精选棚拍 #134"
+    "caption": "迪丽热巴 · 精选棚拍 #134",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 144
   },
   {
     "rank": 135,
@@ -2022,7 +2424,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5769,
-    "caption": "迪丽热巴 · 精选棚拍 #135"
+    "caption": "迪丽热巴 · 精选棚拍 #135",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 143
   },
   {
     "rank": 136,
@@ -2037,7 +2442,10 @@
     "headroom": 0.0892,
     "person_h": 0.9108,
     "person_area": 0.5316,
-    "caption": "迪丽热巴 · 精选棚拍 #136"
+    "caption": "迪丽热巴 · 精选棚拍 #136",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 280
   },
   {
     "rank": 137,
@@ -2052,7 +2460,10 @@
     "headroom": 0.1042,
     "person_h": 0.8958,
     "person_area": 0.5814,
-    "caption": "迪丽热巴 · 精选棚拍 #137"
+    "caption": "迪丽热巴 · 精选棚拍 #137",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 142
   },
   {
     "rank": 138,
@@ -2067,7 +2478,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.6026,
-    "caption": "迪丽热巴 · 精选棚拍 #138"
+    "caption": "迪丽热巴 · 精选棚拍 #138",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 363
   },
   {
     "rank": 139,
@@ -2082,7 +2496,10 @@
     "headroom": 0.0885,
     "person_h": 0.9115,
     "person_area": 0.476,
-    "caption": "迪丽热巴 · 精选棚拍 #139"
+    "caption": "迪丽热巴 · 精选棚拍 #139",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 362
   },
   {
     "rank": 140,
@@ -2097,7 +2514,10 @@
     "headroom": 0.0514,
     "person_h": 0.9486,
     "person_area": 0.6033,
-    "caption": "迪丽热巴 · 精选棚拍 #140"
+    "caption": "迪丽热巴 · 精选棚拍 #140",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 361
   },
   {
     "rank": 141,
@@ -2112,7 +2532,10 @@
     "headroom": 0.0924,
     "person_h": 0.9076,
     "person_area": 0.4335,
-    "caption": "迪丽热巴 · 精选棚拍 #141"
+    "caption": "迪丽热巴 · 精选棚拍 #141",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 141
   },
   {
     "rank": 142,
@@ -2127,7 +2550,10 @@
     "headroom": 0.0892,
     "person_h": 0.9108,
     "person_area": 0.5487,
-    "caption": "迪丽热巴 · 精选棚拍 #142"
+    "caption": "迪丽热巴 · 精选棚拍 #142",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 140
   },
   {
     "rank": 143,
@@ -2142,7 +2568,10 @@
     "headroom": 0.0723,
     "person_h": 0.9277,
     "person_area": 0.5321,
-    "caption": "迪丽热巴 · 精选棚拍 #143"
+    "caption": "迪丽热巴 · 精选棚拍 #143",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 279
   },
   {
     "rank": 144,
@@ -2157,7 +2586,10 @@
     "headroom": 0.0592,
     "person_h": 0.9408,
     "person_area": 0.6228,
-    "caption": "迪丽热巴 · 精选棚拍 #144"
+    "caption": "迪丽热巴 · 精选棚拍 #144",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 278
   },
   {
     "rank": 145,
@@ -2172,7 +2604,10 @@
     "headroom": 0.0618,
     "person_h": 0.9382,
     "person_area": 0.7413,
-    "caption": "迪丽热巴 · 精选棚拍 #145"
+    "caption": "迪丽热巴 · 精选棚拍 #145",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 139
   },
   {
     "rank": 146,
@@ -2187,7 +2622,10 @@
     "headroom": 0.1074,
     "person_h": 0.8926,
     "person_area": 0.5372,
-    "caption": "迪丽热巴 · 精选棚拍 #146"
+    "caption": "迪丽热巴 · 精选棚拍 #146",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 138
   },
   {
     "rank": 147,
@@ -2202,7 +2640,10 @@
     "headroom": 0.1087,
     "person_h": 0.8913,
     "person_area": 0.4214,
-    "caption": "迪丽热巴 · 精选棚拍 #147"
+    "caption": "迪丽热巴 · 精选棚拍 #147",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 360
   },
   {
     "rank": 148,
@@ -2217,7 +2658,10 @@
     "headroom": 0.1185,
     "person_h": 0.8815,
     "person_area": 0.5018,
-    "caption": "迪丽热巴 · 精选棚拍 #148"
+    "caption": "迪丽热巴 · 精选棚拍 #148",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 359
   },
   {
     "rank": 149,
@@ -2232,7 +2676,10 @@
     "headroom": 0.0807,
     "person_h": 0.9193,
     "person_area": 0.5529,
-    "caption": "迪丽热巴 · 精选棚拍 #149"
+    "caption": "迪丽热巴 · 精选棚拍 #149",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 137
   },
   {
     "rank": 150,
@@ -2247,7 +2694,10 @@
     "headroom": 0.1081,
     "person_h": 0.8919,
     "person_area": 0.4823,
-    "caption": "迪丽热巴 · 精选棚拍 #150"
+    "caption": "迪丽热巴 · 精选棚拍 #150",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 277
   },
   {
     "rank": 151,
@@ -2262,7 +2712,10 @@
     "headroom": 0.0716,
     "person_h": 0.9284,
     "person_area": 0.5361,
-    "caption": "迪丽热巴 · 精选棚拍 #151"
+    "caption": "迪丽热巴 · 精选棚拍 #151",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 136
   },
   {
     "rank": 152,
@@ -2277,7 +2730,10 @@
     "headroom": 0.0534,
     "person_h": 0.9466,
     "person_area": 0.4568,
-    "caption": "迪丽热巴 · 精选棚拍 #152"
+    "caption": "迪丽热巴 · 精选棚拍 #152",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 135
   },
   {
     "rank": 153,
@@ -2292,7 +2748,10 @@
     "headroom": 0.1074,
     "person_h": 0.8926,
     "person_area": 0.5187,
-    "caption": "迪丽热巴 · 精选棚拍 #153"
+    "caption": "迪丽热巴 · 精选棚拍 #153",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 358
   },
   {
     "rank": 154,
@@ -2307,7 +2766,10 @@
     "headroom": 0.1087,
     "person_h": 0.8913,
     "person_area": 0.4998,
-    "caption": "迪丽热巴 · 精选棚拍 #154"
+    "caption": "迪丽热巴 · 精选棚拍 #154",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 134
   },
   {
     "rank": 155,
@@ -2322,7 +2784,10 @@
     "headroom": 0.0853,
     "person_h": 0.9147,
     "person_area": 0.4874,
-    "caption": "迪丽热巴 · 精选棚拍 #155"
+    "caption": "迪丽热巴 · 精选棚拍 #155",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 276
   },
   {
     "rank": 156,
@@ -2337,7 +2802,10 @@
     "headroom": 0.0885,
     "person_h": 0.9115,
     "person_area": 0.5035,
-    "caption": "迪丽热巴 · 精选棚拍 #156"
+    "caption": "迪丽热巴 · 精选棚拍 #156",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 357
   },
   {
     "rank": 157,
@@ -2352,7 +2820,10 @@
     "headroom": 0.0729,
     "person_h": 0.9271,
     "person_area": 0.5305,
-    "caption": "迪丽热巴 · 精选棚拍 #157"
+    "caption": "迪丽热巴 · 精选棚拍 #157",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 133
   },
   {
     "rank": 158,
@@ -2367,7 +2838,10 @@
     "headroom": 0.0918,
     "person_h": 0.9082,
     "person_area": 0.5563,
-    "caption": "迪丽热巴 · 精选棚拍 #158"
+    "caption": "迪丽热巴 · 精选棚拍 #158",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 275
   },
   {
     "rank": 159,
@@ -2382,7 +2856,10 @@
     "headroom": 0.0664,
     "person_h": 0.9336,
     "person_area": 0.5821,
-    "caption": "迪丽热巴 · 精选棚拍 #159"
+    "caption": "迪丽热巴 · 精选棚拍 #159",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 132
   },
   {
     "rank": 160,
@@ -2397,7 +2874,10 @@
     "headroom": 0.0508,
     "person_h": 0.9492,
     "person_area": 0.4517,
-    "caption": "迪丽热巴 · 精选棚拍 #160"
+    "caption": "迪丽热巴 · 精选棚拍 #160",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 356
   },
   {
     "rank": 161,
@@ -2412,7 +2892,10 @@
     "headroom": 0.0931,
     "person_h": 0.9069,
     "person_area": 0.4965,
-    "caption": "迪丽热巴 · 精选棚拍 #161"
+    "caption": "迪丽热巴 · 精选棚拍 #161",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 355
   },
   {
     "rank": 162,
@@ -2427,7 +2910,10 @@
     "headroom": 0.0553,
     "person_h": 0.9447,
     "person_area": 0.7211,
-    "caption": "迪丽热巴 · 精选棚拍 #162"
+    "caption": "迪丽热巴 · 精选棚拍 #162",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 131
   },
   {
     "rank": 163,
@@ -2442,7 +2928,10 @@
     "headroom": 0.1146,
     "person_h": 0.8854,
     "person_area": 0.5271,
-    "caption": "迪丽热巴 · 精选棚拍 #163"
+    "caption": "迪丽热巴 · 精选棚拍 #163",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 274
   },
   {
     "rank": 164,
@@ -2457,7 +2946,10 @@
     "headroom": 0.0579,
     "person_h": 0.9421,
     "person_area": 0.4646,
-    "caption": "迪丽热巴 · 精选棚拍 #164"
+    "caption": "迪丽热巴 · 精选棚拍 #164",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 130
   },
   {
     "rank": 165,
@@ -2472,7 +2964,10 @@
     "headroom": 0.1068,
     "person_h": 0.8932,
     "person_area": 0.4959,
-    "caption": "迪丽热巴 · 精选棚拍 #165"
+    "caption": "迪丽热巴 · 精选棚拍 #165",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 354
   },
   {
     "rank": 166,
@@ -2487,7 +2982,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5621,
-    "caption": "迪丽热巴 · 精选棚拍 #166"
+    "caption": "迪丽热巴 · 精选棚拍 #166",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 129
   },
   {
     "rank": 167,
@@ -2502,7 +3000,10 @@
     "headroom": 0.0924,
     "person_h": 0.9076,
     "person_area": 0.5011,
-    "caption": "迪丽热巴 · 精选棚拍 #167"
+    "caption": "迪丽热巴 · 精选棚拍 #167",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 128
   },
   {
     "rank": 168,
@@ -2517,7 +3018,10 @@
     "headroom": 0.069,
     "person_h": 0.931,
     "person_area": 0.4655,
-    "caption": "迪丽热巴 · 精选棚拍 #168"
+    "caption": "迪丽热巴 · 精选棚拍 #168",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 353
   },
   {
     "rank": 169,
@@ -2532,7 +3036,10 @@
     "headroom": 0.1172,
     "person_h": 0.8828,
     "person_area": 0.5025,
-    "caption": "迪丽热巴 · 精选棚拍 #169"
+    "caption": "迪丽热巴 · 精选棚拍 #169",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 273
   },
   {
     "rank": 170,
@@ -2547,7 +3054,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5395,
-    "caption": "迪丽热巴 · 精选棚拍 #170"
+    "caption": "迪丽热巴 · 精选棚拍 #170",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 127
   },
   {
     "rank": 171,
@@ -2562,7 +3072,10 @@
     "headroom": 0.054,
     "person_h": 0.946,
     "person_area": 0.6493,
-    "caption": "迪丽热巴 · 精选棚拍 #171"
+    "caption": "迪丽热巴 · 精选棚拍 #171",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 272
   },
   {
     "rank": 172,
@@ -2577,7 +3090,10 @@
     "headroom": 0.0749,
     "person_h": 0.9251,
     "person_area": 0.5299,
-    "caption": "迪丽热巴 · 精选棚拍 #172"
+    "caption": "迪丽热巴 · 精选棚拍 #172",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 126
   },
   {
     "rank": 173,
@@ -2592,7 +3108,10 @@
     "headroom": 0.0788,
     "person_h": 0.9212,
     "person_area": 0.6068,
-    "caption": "迪丽热巴 · 精选棚拍 #173"
+    "caption": "迪丽热巴 · 精选棚拍 #173",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 352
   },
   {
     "rank": 174,
@@ -2607,7 +3126,10 @@
     "headroom": 0.0944,
     "person_h": 0.9056,
     "person_area": 0.6025,
-    "caption": "迪丽热巴 · 精选棚拍 #174"
+    "caption": "迪丽热巴 · 精选棚拍 #174",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 125
   },
   {
     "rank": 175,
@@ -2622,7 +3144,10 @@
     "headroom": 0.0983,
     "person_h": 0.9017,
     "person_area": 0.4847,
-    "caption": "迪丽热巴 · 精选棚拍 #175"
+    "caption": "迪丽热巴 · 精选棚拍 #175",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 271
   },
   {
     "rank": 176,
@@ -2637,7 +3162,10 @@
     "headroom": 0.0957,
     "person_h": 0.9043,
     "person_area": 0.578,
-    "caption": "迪丽热巴 · 精选棚拍 #176"
+    "caption": "迪丽热巴 · 精选棚拍 #176",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 351
   },
   {
     "rank": 177,
@@ -2652,7 +3180,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.6398,
-    "caption": "迪丽热巴 · 精选棚拍 #177"
+    "caption": "迪丽热巴 · 精选棚拍 #177",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 124
   },
   {
     "rank": 178,
@@ -2667,7 +3198,10 @@
     "headroom": 0.0859,
     "person_h": 0.9141,
     "person_area": 0.628,
-    "caption": "迪丽热巴 · 精选棚拍 #178"
+    "caption": "迪丽热巴 · 精选棚拍 #178",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 123
   },
   {
     "rank": 179,
@@ -2682,7 +3216,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.4953,
-    "caption": "迪丽热巴 · 精选棚拍 #179"
+    "caption": "迪丽热巴 · 精选棚拍 #179",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 122
   },
   {
     "rank": 180,
@@ -2697,7 +3234,10 @@
     "headroom": 0.0697,
     "person_h": 0.9303,
     "person_area": 0.6127,
-    "caption": "迪丽热巴 · 精选棚拍 #180"
+    "caption": "迪丽热巴 · 精选棚拍 #180",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 270
   },
   {
     "rank": 181,
@@ -2712,7 +3252,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.4435,
-    "caption": "迪丽热巴 · 精选棚拍 #181"
+    "caption": "迪丽热巴 · 精选棚拍 #181",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 350
   },
   {
     "rank": 182,
@@ -2727,7 +3270,10 @@
     "headroom": 0.1146,
     "person_h": 0.8854,
     "person_area": 0.4125,
-    "caption": "迪丽热巴 · 精选棚拍 #182"
+    "caption": "迪丽热巴 · 精选棚拍 #182",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 121
   },
   {
     "rank": 183,
@@ -2742,7 +3288,10 @@
     "headroom": 0.0736,
     "person_h": 0.9264,
     "person_area": 0.7769,
-    "caption": "迪丽热巴 · 精选棚拍 #183"
+    "caption": "迪丽热巴 · 精选棚拍 #183",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 349
   },
   {
     "rank": 184,
@@ -2757,7 +3306,10 @@
     "headroom": 0.0547,
     "person_h": 0.9453,
     "person_area": 0.5352,
-    "caption": "迪丽热巴 · 精选棚拍 #184"
+    "caption": "迪丽热巴 · 精选棚拍 #184",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 348
   },
   {
     "rank": 185,
@@ -2772,7 +3324,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.6469,
-    "caption": "迪丽热巴 · 精选棚拍 #185"
+    "caption": "迪丽热巴 · 精选棚拍 #185",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 269
   },
   {
     "rank": 186,
@@ -2787,7 +3342,10 @@
     "headroom": 0.0833,
     "person_h": 0.9167,
     "person_area": 0.4361,
-    "caption": "迪丽热巴 · 精选棚拍 #186"
+    "caption": "迪丽热巴 · 精选棚拍 #186",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 120
   },
   {
     "rank": 187,
@@ -2802,7 +3360,10 @@
     "headroom": 0.0638,
     "person_h": 0.9362,
     "person_area": 0.5718,
-    "caption": "迪丽热巴 · 精选棚拍 #187"
+    "caption": "迪丽热巴 · 精选棚拍 #187",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 119
   },
   {
     "rank": 188,
@@ -2817,7 +3378,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5906,
-    "caption": "迪丽热巴 · 精选棚拍 #188"
+    "caption": "迪丽热巴 · 精选棚拍 #188",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 268
   },
   {
     "rank": 189,
@@ -2832,7 +3396,10 @@
     "headroom": 0.0892,
     "person_h": 0.9108,
     "person_area": 0.5926,
-    "caption": "迪丽热巴 · 精选棚拍 #189"
+    "caption": "迪丽热巴 · 精选棚拍 #189",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 118
   },
   {
     "rank": 190,
@@ -2847,7 +3414,10 @@
     "headroom": 0.0514,
     "person_h": 0.9486,
     "person_area": 0.6535,
-    "caption": "迪丽热巴 · 精选棚拍 #190"
+    "caption": "迪丽热巴 · 精选棚拍 #190",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 347
   },
   {
     "rank": 191,
@@ -2862,7 +3432,10 @@
     "headroom": 0.0957,
     "person_h": 0.9043,
     "person_area": 0.442,
-    "caption": "迪丽热巴 · 精选棚拍 #191"
+    "caption": "迪丽热巴 · 精选棚拍 #191",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 117
   },
   {
     "rank": 192,
@@ -2877,7 +3450,10 @@
     "headroom": 0.0697,
     "person_h": 0.9303,
     "person_area": 0.4963,
-    "caption": "迪丽热巴 · 精选棚拍 #192"
+    "caption": "迪丽热巴 · 精选棚拍 #192",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 346
   },
   {
     "rank": 193,
@@ -2892,7 +3468,10 @@
     "headroom": 0.0957,
     "person_h": 0.9043,
     "person_area": 0.5695,
-    "caption": "迪丽热巴 · 精选棚拍 #193"
+    "caption": "迪丽热巴 · 精选棚拍 #193",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 116
   },
   {
     "rank": 194,
@@ -2907,7 +3486,10 @@
     "headroom": 0.1113,
     "person_h": 0.8887,
     "person_area": 0.5116,
-    "caption": "迪丽热巴 · 精选棚拍 #194"
+    "caption": "迪丽热巴 · 精选棚拍 #194",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 267
   },
   {
     "rank": 195,
@@ -2922,7 +3504,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.4038,
-    "caption": "迪丽热巴 · 精选棚拍 #195"
+    "caption": "迪丽热巴 · 精选棚拍 #195",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 115
   },
   {
     "rank": 196,
@@ -2937,7 +3522,10 @@
     "headroom": 0.0762,
     "person_h": 0.9238,
     "person_area": 0.5482,
-    "caption": "迪丽热巴 · 精选棚拍 #196"
+    "caption": "迪丽热巴 · 精选棚拍 #196",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 345
   },
   {
     "rank": 197,
@@ -2952,7 +3540,10 @@
     "headroom": 0.0677,
     "person_h": 0.9323,
     "person_area": 0.5608,
-    "caption": "迪丽热巴 · 精选棚拍 #197"
+    "caption": "迪丽热巴 · 精选棚拍 #197",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 266
   },
   {
     "rank": 198,
@@ -2967,7 +3558,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5071,
-    "caption": "迪丽热巴 · 精选棚拍 #198"
+    "caption": "迪丽热巴 · 精选棚拍 #198",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 114
   },
   {
     "rank": 199,
@@ -2982,7 +3576,10 @@
     "headroom": 0.0996,
     "person_h": 0.9004,
     "person_area": 0.4155,
-    "caption": "迪丽热巴 · 精选棚拍 #199"
+    "caption": "迪丽热巴 · 精选棚拍 #199",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 113
   },
   {
     "rank": 200,
@@ -2997,7 +3594,10 @@
     "headroom": 0.0566,
     "person_h": 0.9434,
     "person_area": 0.5028,
-    "caption": "迪丽热巴 · 精选棚拍 #200"
+    "caption": "迪丽热巴 · 精选棚拍 #200",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 344
   },
   {
     "rank": 201,
@@ -3012,7 +3612,10 @@
     "headroom": 0.0879,
     "person_h": 0.9121,
     "person_area": 0.588,
-    "caption": "迪丽热巴 · 精选棚拍 #201"
+    "caption": "迪丽热巴 · 精选棚拍 #201",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 265
   },
   {
     "rank": 202,
@@ -3027,7 +3630,10 @@
     "headroom": 0.0488,
     "person_h": 0.9512,
     "person_area": 0.5964,
-    "caption": "迪丽热巴 · 精选棚拍 #202"
+    "caption": "迪丽热巴 · 精选棚拍 #202",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 112
   },
   {
     "rank": 203,
@@ -3042,7 +3648,10 @@
     "headroom": 0.1042,
     "person_h": 0.8958,
     "person_area": 0.5302,
-    "caption": "迪丽热巴 · 精选棚拍 #203"
+    "caption": "迪丽热巴 · 精选棚拍 #203",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 343
   },
   {
     "rank": 204,
@@ -3057,7 +3666,10 @@
     "headroom": 0.0443,
     "person_h": 0.9557,
     "person_area": 0.6165,
-    "caption": "迪丽热巴 · 精选棚拍 #204"
+    "caption": "迪丽热巴 · 精选棚拍 #204",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 111
   },
   {
     "rank": 205,
@@ -3072,7 +3684,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.4851,
-    "caption": "迪丽热巴 · 精选棚拍 #205"
+    "caption": "迪丽热巴 · 精选棚拍 #205",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 342
   },
   {
     "rank": 206,
@@ -3087,7 +3702,10 @@
     "headroom": 0.1003,
     "person_h": 0.8997,
     "person_area": 0.5507,
-    "caption": "迪丽热巴 · 精选棚拍 #206"
+    "caption": "迪丽热巴 · 精选棚拍 #206",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 110
   },
   {
     "rank": 207,
@@ -3102,7 +3720,10 @@
     "headroom": 0.1139,
     "person_h": 0.8861,
     "person_area": 0.3994,
-    "caption": "迪丽热巴 · 精选棚拍 #207"
+    "caption": "迪丽热巴 · 精选棚拍 #207",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 264
   },
   {
     "rank": 208,
@@ -3117,7 +3738,10 @@
     "headroom": 0.071,
     "person_h": 0.929,
     "person_area": 0.5372,
-    "caption": "迪丽热巴 · 精选棚拍 #208"
+    "caption": "迪丽热巴 · 精选棚拍 #208",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 109
   },
   {
     "rank": 209,
@@ -3132,7 +3756,10 @@
     "headroom": 0.0514,
     "person_h": 0.9486,
     "person_area": 0.6011,
-    "caption": "迪丽热巴 · 精选棚拍 #209"
+    "caption": "迪丽热巴 · 精选棚拍 #209",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 341
   },
   {
     "rank": 210,
@@ -3147,7 +3774,10 @@
     "headroom": 0.1087,
     "person_h": 0.8913,
     "person_area": 0.498,
-    "caption": "迪丽热巴 · 精选棚拍 #210"
+    "caption": "迪丽热巴 · 精选棚拍 #210",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 263
   },
   {
     "rank": 211,
@@ -3162,7 +3792,10 @@
     "headroom": 0.1061,
     "person_h": 0.8939,
     "person_area": 0.6807,
-    "caption": "迪丽热巴 · 精选棚拍 #211"
+    "caption": "迪丽热巴 · 精选棚拍 #211",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 108
   },
   {
     "rank": 212,
@@ -3177,7 +3810,10 @@
     "headroom": 0.0514,
     "person_h": 0.9486,
     "person_area": 0.6995,
-    "caption": "迪丽热巴 · 精选棚拍 #212"
+    "caption": "迪丽热巴 · 精选棚拍 #212",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 340
   },
   {
     "rank": 213,
@@ -3192,7 +3828,10 @@
     "headroom": 0.1146,
     "person_h": 0.8854,
     "person_area": 0.4777,
-    "caption": "迪丽热巴 · 精选棚拍 #213"
+    "caption": "迪丽热巴 · 精选棚拍 #213",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 107
   },
   {
     "rank": 214,
@@ -3207,7 +3846,10 @@
     "headroom": 0.0846,
     "person_h": 0.9154,
     "person_area": 0.6443,
-    "caption": "迪丽热巴 · 精选棚拍 #214"
+    "caption": "迪丽热巴 · 精选棚拍 #214",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 262
   },
   {
     "rank": 215,
@@ -3222,7 +3864,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.4813,
-    "caption": "迪丽热巴 · 精选棚拍 #215"
+    "caption": "迪丽热巴 · 精选棚拍 #215",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 106
   },
   {
     "rank": 216,
@@ -3237,7 +3882,10 @@
     "headroom": 0.0534,
     "person_h": 0.9466,
     "person_area": 0.5245,
-    "caption": "迪丽热巴 · 精选棚拍 #216"
+    "caption": "迪丽热巴 · 精选棚拍 #216",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 105
   },
   {
     "rank": 217,
@@ -3252,7 +3900,10 @@
     "headroom": 0.1003,
     "person_h": 0.8997,
     "person_area": 0.5038,
-    "caption": "迪丽热巴 · 精选棚拍 #217"
+    "caption": "迪丽热巴 · 精选棚拍 #217",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 339
   },
   {
     "rank": 218,
@@ -3267,7 +3918,10 @@
     "headroom": 0.0846,
     "person_h": 0.9154,
     "person_area": 0.6262,
-    "caption": "迪丽热巴 · 精选棚拍 #218"
+    "caption": "迪丽热巴 · 精选棚拍 #218",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 338
   },
   {
     "rank": 219,
@@ -3282,7 +3936,10 @@
     "headroom": 0.0977,
     "person_h": 0.9023,
     "person_area": 0.5977,
-    "caption": "迪丽热巴 · 精选棚拍 #219"
+    "caption": "迪丽热巴 · 精选棚拍 #219",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 104
   },
   {
     "rank": 220,
@@ -3297,7 +3954,10 @@
     "headroom": 0.1022,
     "person_h": 0.8978,
     "person_area": 0.4497,
-    "caption": "迪丽热巴 · 精选棚拍 #220"
+    "caption": "迪丽热巴 · 精选棚拍 #220",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 261
   },
   {
     "rank": 221,
@@ -3312,7 +3972,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.4675,
-    "caption": "迪丽热巴 · 精选棚拍 #221"
+    "caption": "迪丽热巴 · 精选棚拍 #221",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 103
   },
   {
     "rank": 222,
@@ -3327,7 +3990,10 @@
     "headroom": 0.112,
     "person_h": 0.888,
     "person_area": 0.3704,
-    "caption": "迪丽热巴 · 精选棚拍 #222"
+    "caption": "迪丽热巴 · 精选棚拍 #222",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 102
   },
   {
     "rank": 223,
@@ -3342,7 +4008,10 @@
     "headroom": 0.0632,
     "person_h": 0.9368,
     "person_area": 0.4895,
-    "caption": "迪丽热巴 · 精选棚拍 #223"
+    "caption": "迪丽热巴 · 精选棚拍 #223",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 260
   },
   {
     "rank": 224,
@@ -3357,7 +4026,10 @@
     "headroom": 0.0911,
     "person_h": 0.9089,
     "person_area": 0.6707,
-    "caption": "迪丽热巴 · 精选棚拍 #224"
+    "caption": "迪丽热巴 · 精选棚拍 #224",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 337
   },
   {
     "rank": 225,
@@ -3372,7 +4044,10 @@
     "headroom": 0.1035,
     "person_h": 0.8965,
     "person_area": 0.5604,
-    "caption": "迪丽热巴 · 精选棚拍 #225"
+    "caption": "迪丽热巴 · 精选棚拍 #225",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 101
   },
   {
     "rank": 226,
@@ -3387,7 +4062,10 @@
     "headroom": 0.0723,
     "person_h": 0.9277,
     "person_area": 0.568,
-    "caption": "迪丽热巴 · 精选棚拍 #226"
+    "caption": "迪丽热巴 · 精选棚拍 #226",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 336
   },
   {
     "rank": 227,
@@ -3402,7 +4080,10 @@
     "headroom": 0.0924,
     "person_h": 0.9076,
     "person_area": 0.5779,
-    "caption": "迪丽热巴 · 精选棚拍 #227"
+    "caption": "迪丽热巴 · 精选棚拍 #227",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 259
   },
   {
     "rank": 228,
@@ -3417,7 +4098,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.5297,
-    "caption": "迪丽热巴 · 精选棚拍 #228"
+    "caption": "迪丽热巴 · 精选棚拍 #228",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 100
   },
   {
     "rank": 229,
@@ -3432,7 +4116,10 @@
     "headroom": 0.0755,
     "person_h": 0.9245,
     "person_area": 0.5004,
-    "caption": "迪丽热巴 · 精选棚拍 #229"
+    "caption": "迪丽热巴 · 精选棚拍 #229",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 335
   },
   {
     "rank": 230,
@@ -3447,7 +4134,10 @@
     "headroom": 0.0801,
     "person_h": 0.9199,
     "person_area": 0.5909,
-    "caption": "迪丽热巴 · 精选棚拍 #230"
+    "caption": "迪丽热巴 · 精选棚拍 #230",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 99
   },
   {
     "rank": 231,
@@ -3462,7 +4152,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.3048,
-    "caption": "迪丽热巴 · 精选棚拍 #231"
+    "caption": "迪丽热巴 · 精选棚拍 #231",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 98
   },
   {
     "rank": 232,
@@ -3477,7 +4170,10 @@
     "headroom": 0.054,
     "person_h": 0.946,
     "person_area": 0.5452,
-    "caption": "迪丽热巴 · 精选棚拍 #232"
+    "caption": "迪丽热巴 · 精选棚拍 #232",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 334
   },
   {
     "rank": 233,
@@ -3492,7 +4188,10 @@
     "headroom": 0.0716,
     "person_h": 0.9284,
     "person_area": 0.6023,
-    "caption": "迪丽热巴 · 精选棚拍 #233"
+    "caption": "迪丽热巴 · 精选棚拍 #233",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 258
   },
   {
     "rank": 234,
@@ -3507,7 +4206,10 @@
     "headroom": 0.082,
     "person_h": 0.918,
     "person_area": 0.5469,
-    "caption": "迪丽热巴 · 精选棚拍 #234"
+    "caption": "迪丽热巴 · 精选棚拍 #234",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 97
   },
   {
     "rank": 235,
@@ -3522,7 +4224,10 @@
     "headroom": 0.0501,
     "person_h": 0.9499,
     "person_area": 0.6971,
-    "caption": "迪丽热巴 · 精选棚拍 #235"
+    "caption": "迪丽热巴 · 精选棚拍 #235",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 333
   },
   {
     "rank": 236,
@@ -3537,7 +4242,10 @@
     "headroom": 0.0801,
     "person_h": 0.9199,
     "person_area": 0.4904,
-    "caption": "迪丽热巴 · 精选棚拍 #236"
+    "caption": "迪丽热巴 · 精选棚拍 #236",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 96
   },
   {
     "rank": 237,
@@ -3552,7 +4260,10 @@
     "headroom": 0.1165,
     "person_h": 0.8835,
     "person_area": 0.521,
-    "caption": "迪丽热巴 · 精选棚拍 #237"
+    "caption": "迪丽热巴 · 精选棚拍 #237",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 257
   },
   {
     "rank": 238,
@@ -3567,7 +4278,10 @@
     "headroom": 0.1061,
     "person_h": 0.8939,
     "person_area": 0.532,
-    "caption": "迪丽热巴 · 精选棚拍 #238"
+    "caption": "迪丽热巴 · 精选棚拍 #238",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 95
   },
   {
     "rank": 239,
@@ -3582,7 +4296,10 @@
     "headroom": 0.1009,
     "person_h": 0.8991,
     "person_area": 0.5079,
-    "caption": "迪丽热巴 · 精选棚拍 #239"
+    "caption": "迪丽热巴 · 精选棚拍 #239",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 332
   },
   {
     "rank": 240,
@@ -3597,7 +4314,10 @@
     "headroom": 0.0658,
     "person_h": 0.9342,
     "person_area": 0.5822,
-    "caption": "迪丽热巴 · 精选棚拍 #240"
+    "caption": "迪丽热巴 · 精选棚拍 #240",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 256
   },
   {
     "rank": 241,
@@ -3612,7 +4332,10 @@
     "headroom": 0.099,
     "person_h": 0.901,
     "person_area": 0.4036,
-    "caption": "迪丽热巴 · 精选棚拍 #241"
+    "caption": "迪丽热巴 · 精选棚拍 #241",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 94
   },
   {
     "rank": 242,
@@ -3627,7 +4350,10 @@
     "headroom": 0.0905,
     "person_h": 0.9095,
     "person_area": 0.5647,
-    "caption": "迪丽热巴 · 精选棚拍 #242"
+    "caption": "迪丽热巴 · 精选棚拍 #242",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 93
   },
   {
     "rank": 243,
@@ -3642,7 +4368,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5356,
-    "caption": "迪丽热巴 · 精选棚拍 #243"
+    "caption": "迪丽热巴 · 精选棚拍 #243",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 331
   },
   {
     "rank": 244,
@@ -3657,7 +4386,10 @@
     "headroom": 0.0977,
     "person_h": 0.9023,
     "person_area": 0.4702,
-    "caption": "迪丽热巴 · 精选棚拍 #244"
+    "caption": "迪丽热巴 · 精选棚拍 #244",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 92
   },
   {
     "rank": 245,
@@ -3672,7 +4404,10 @@
     "headroom": 0.0443,
     "person_h": 0.9557,
     "person_area": 0.5591,
-    "caption": "迪丽热巴 · 精选棚拍 #245"
+    "caption": "迪丽热巴 · 精选棚拍 #245",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 255
   },
   {
     "rank": 246,
@@ -3687,7 +4422,10 @@
     "headroom": 0.0749,
     "person_h": 0.9251,
     "person_area": 0.5148,
-    "caption": "迪丽热巴 · 精选棚拍 #246"
+    "caption": "迪丽热巴 · 精选棚拍 #246",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 330
   },
   {
     "rank": 247,
@@ -3702,7 +4440,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5623,
-    "caption": "迪丽热巴 · 精选棚拍 #247"
+    "caption": "迪丽热巴 · 精选棚拍 #247",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 91
   },
   {
     "rank": 248,
@@ -3717,7 +4458,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.4432,
-    "caption": "迪丽热巴 · 精选棚拍 #248"
+    "caption": "迪丽热巴 · 精选棚拍 #248",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 90
   },
   {
     "rank": 249,
@@ -3732,7 +4476,10 @@
     "headroom": 0.0475,
     "person_h": 0.9525,
     "person_area": 0.4038,
-    "caption": "迪丽热巴 · 精选棚拍 #249"
+    "caption": "迪丽热巴 · 精选棚拍 #249",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 254
   },
   {
     "rank": 250,
@@ -3747,7 +4494,10 @@
     "headroom": 0.0905,
     "person_h": 0.9095,
     "person_area": 0.557,
-    "caption": "迪丽热巴 · 精选棚拍 #250"
+    "caption": "迪丽热巴 · 精选棚拍 #250",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 329
   },
   {
     "rank": 251,
@@ -3762,7 +4512,10 @@
     "headroom": 0.1016,
     "person_h": 0.8984,
     "person_area": 0.506,
-    "caption": "迪丽热巴 · 精选棚拍 #251"
+    "caption": "迪丽热巴 · 精选棚拍 #251",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 89
   },
   {
     "rank": 252,
@@ -3777,7 +4530,10 @@
     "headroom": 0.0924,
     "person_h": 0.9076,
     "person_area": 0.5412,
-    "caption": "迪丽热巴 · 精选棚拍 #252"
+    "caption": "迪丽热巴 · 精选棚拍 #252",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 328
   },
   {
     "rank": 253,
@@ -3792,7 +4548,10 @@
     "headroom": 0.0729,
     "person_h": 0.9271,
     "person_area": 0.4659,
-    "caption": "迪丽热巴 · 精选棚拍 #253"
+    "caption": "迪丽热巴 · 精选棚拍 #253",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 253
   },
   {
     "rank": 254,
@@ -3807,7 +4566,10 @@
     "headroom": 0.1068,
     "person_h": 0.8932,
     "person_area": 0.5218,
-    "caption": "迪丽热巴 · 精选棚拍 #254"
+    "caption": "迪丽热巴 · 精选棚拍 #254",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 88
   },
   {
     "rank": 255,
@@ -3822,7 +4584,10 @@
     "headroom": 0.1146,
     "person_h": 0.8854,
     "person_area": 0.3693,
-    "caption": "迪丽热巴 · 精选棚拍 #255"
+    "caption": "迪丽热巴 · 精选棚拍 #255",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 327
   },
   {
     "rank": 256,
@@ -3837,7 +4602,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5021,
-    "caption": "迪丽热巴 · 精选棚拍 #256"
+    "caption": "迪丽热巴 · 精选棚拍 #256",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 87
   },
   {
     "rank": 257,
@@ -3852,7 +4620,10 @@
     "headroom": 0.097,
     "person_h": 0.903,
     "person_area": 0.3622,
-    "caption": "迪丽热巴 · 精选棚拍 #257"
+    "caption": "迪丽热巴 · 精选棚拍 #257",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 86
   },
   {
     "rank": 258,
@@ -3867,7 +4638,10 @@
     "headroom": 0.0866,
     "person_h": 0.9134,
     "person_area": 0.5741,
-    "caption": "迪丽热巴 · 精选棚拍 #258"
+    "caption": "迪丽热巴 · 精选棚拍 #258",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 252
   },
   {
     "rank": 259,
@@ -3882,7 +4656,10 @@
     "headroom": 0.0944,
     "person_h": 0.9056,
     "person_area": 0.5432,
-    "caption": "迪丽热巴 · 精选棚拍 #259"
+    "caption": "迪丽热巴 · 精选棚拍 #259",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 85
   },
   {
     "rank": 260,
@@ -3897,7 +4674,10 @@
     "headroom": 0.1009,
     "person_h": 0.8991,
     "person_area": 0.4496,
-    "caption": "迪丽热巴 · 精选棚拍 #260"
+    "caption": "迪丽热巴 · 精选棚拍 #260",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 326
   },
   {
     "rank": 261,
@@ -3912,7 +4692,10 @@
     "headroom": 0.0514,
     "person_h": 0.9486,
     "person_area": 0.7243,
-    "caption": "迪丽热巴 · 精选棚拍 #261"
+    "caption": "迪丽热巴 · 精选棚拍 #261",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 325
   },
   {
     "rank": 262,
@@ -3927,7 +4710,10 @@
     "headroom": 0.0951,
     "person_h": 0.9049,
     "person_area": 0.6216,
-    "caption": "迪丽热巴 · 精选棚拍 #262"
+    "caption": "迪丽热巴 · 精选棚拍 #262",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 84
   },
   {
     "rank": 263,
@@ -3942,7 +4728,10 @@
     "headroom": 0.0514,
     "person_h": 0.9486,
     "person_area": 0.5496,
-    "caption": "迪丽热巴 · 精选棚拍 #263"
+    "caption": "迪丽热巴 · 精选棚拍 #263",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 251
   },
   {
     "rank": 264,
@@ -3957,7 +4746,10 @@
     "headroom": 0.0703,
     "person_h": 0.9297,
     "person_area": 0.5313,
-    "caption": "迪丽热巴 · 精选棚拍 #264"
+    "caption": "迪丽热巴 · 精选棚拍 #264",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 83
   },
   {
     "rank": 265,
@@ -3972,7 +4764,10 @@
     "headroom": 0.0918,
     "person_h": 0.9082,
     "person_area": 0.5071,
-    "caption": "迪丽热巴 · 精选棚拍 #265"
+    "caption": "迪丽热巴 · 精选棚拍 #265",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 250
   },
   {
     "rank": 266,
@@ -3987,7 +4782,10 @@
     "headroom": 0.0566,
     "person_h": 0.9434,
     "person_area": 0.6714,
-    "caption": "迪丽热巴 · 精选棚拍 #266"
+    "caption": "迪丽热巴 · 精选棚拍 #266",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 82
   },
   {
     "rank": 267,
@@ -4002,7 +4800,10 @@
     "headroom": 0.1172,
     "person_h": 0.8828,
     "person_area": 0.5624,
-    "caption": "迪丽热巴 · 精选棚拍 #267"
+    "caption": "迪丽热巴 · 精选棚拍 #267",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 324
   },
   {
     "rank": 268,
@@ -4017,7 +4818,10 @@
     "headroom": 0.0729,
     "person_h": 0.9271,
     "person_area": 0.5881,
-    "caption": "迪丽热巴 · 精选棚拍 #268"
+    "caption": "迪丽热巴 · 精选棚拍 #268",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 81
   },
   {
     "rank": 269,
@@ -4032,7 +4836,10 @@
     "headroom": 0.0632,
     "person_h": 0.9368,
     "person_area": 0.6145,
-    "caption": "迪丽热巴 · 精选棚拍 #269"
+    "caption": "迪丽热巴 · 精选棚拍 #269",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 323
   },
   {
     "rank": 270,
@@ -4047,7 +4854,10 @@
     "headroom": 0.1159,
     "person_h": 0.8841,
     "person_area": 0.5227,
-    "caption": "迪丽热巴 · 精选棚拍 #270"
+    "caption": "迪丽热巴 · 精选棚拍 #270",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 80
   },
   {
     "rank": 271,
@@ -4062,7 +4872,10 @@
     "headroom": 0.0605,
     "person_h": 0.9395,
     "person_area": 0.5068,
-    "caption": "迪丽热巴 · 精选棚拍 #271"
+    "caption": "迪丽热巴 · 精选棚拍 #271",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 322
   },
   {
     "rank": 272,
@@ -4077,7 +4890,10 @@
     "headroom": 0.0638,
     "person_h": 0.9362,
     "person_area": 0.5532,
-    "caption": "迪丽热巴 · 精选棚拍 #272"
+    "caption": "迪丽热巴 · 精选棚拍 #272",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 249
   },
   {
     "rank": 273,
@@ -4092,7 +4908,10 @@
     "headroom": 0.0423,
     "person_h": 0.9577,
     "person_area": 0.566,
-    "caption": "迪丽热巴 · 精选棚拍 #273"
+    "caption": "迪丽热巴 · 精选棚拍 #273",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 79
   },
   {
     "rank": 274,
@@ -4107,7 +4926,10 @@
     "headroom": 0.0944,
     "person_h": 0.9056,
     "person_area": 0.5463,
-    "caption": "迪丽热巴 · 精选棚拍 #274"
+    "caption": "迪丽热巴 · 精选棚拍 #274",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 78
   },
   {
     "rank": 275,
@@ -4122,7 +4944,10 @@
     "headroom": 0.071,
     "person_h": 0.929,
     "person_area": 0.563,
-    "caption": "迪丽热巴 · 精选棚拍 #275"
+    "caption": "迪丽热巴 · 精选棚拍 #275",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 321
   },
   {
     "rank": 276,
@@ -4137,7 +4962,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.5315,
-    "caption": "迪丽热巴 · 精选棚拍 #276"
+    "caption": "迪丽热巴 · 精选棚拍 #276",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 248
   },
   {
     "rank": 277,
@@ -4152,7 +4980,10 @@
     "headroom": 0.0794,
     "person_h": 0.9206,
     "person_area": 0.6258,
-    "caption": "迪丽热巴 · 精选棚拍 #277"
+    "caption": "迪丽热巴 · 精选棚拍 #277",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 77
   },
   {
     "rank": 278,
@@ -4167,7 +4998,10 @@
     "headroom": 0.1185,
     "person_h": 0.8815,
     "person_area": 0.4659,
-    "caption": "迪丽热巴 · 精选棚拍 #278"
+    "caption": "迪丽热巴 · 精选棚拍 #278",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 320
   },
   {
     "rank": 279,
@@ -4182,7 +5016,10 @@
     "headroom": 0.0736,
     "person_h": 0.9264,
     "person_area": 0.5159,
-    "caption": "迪丽热巴 · 精选棚拍 #279"
+    "caption": "迪丽热巴 · 精选棚拍 #279",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 247
   },
   {
     "rank": 280,
@@ -4197,7 +5034,10 @@
     "headroom": 0.0723,
     "person_h": 0.9277,
     "person_area": 0.4259,
-    "caption": "迪丽热巴 · 精选棚拍 #280"
+    "caption": "迪丽热巴 · 精选棚拍 #280",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 76
   },
   {
     "rank": 281,
@@ -4212,7 +5052,10 @@
     "headroom": 0.0827,
     "person_h": 0.9173,
     "person_area": 0.5642,
-    "caption": "迪丽热巴 · 精选棚拍 #281"
+    "caption": "迪丽热巴 · 精选棚拍 #281",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 75
   },
   {
     "rank": 282,
@@ -4227,7 +5070,10 @@
     "headroom": 0.0547,
     "person_h": 0.9453,
     "person_area": 0.6875,
-    "caption": "迪丽热巴 · 精选棚拍 #282"
+    "caption": "迪丽热巴 · 精选棚拍 #282",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 319
   },
   {
     "rank": 283,
@@ -4242,7 +5088,10 @@
     "headroom": 0.1055,
     "person_h": 0.8945,
     "person_area": 0.517,
-    "caption": "迪丽热巴 · 精选棚拍 #283"
+    "caption": "迪丽热巴 · 精选棚拍 #283",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 74
   },
   {
     "rank": 284,
@@ -4257,7 +5106,10 @@
     "headroom": 0.0859,
     "person_h": 0.9141,
     "person_area": 0.683,
-    "caption": "迪丽热巴 · 精选棚拍 #284"
+    "caption": "迪丽热巴 · 精选棚拍 #284",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 73
   },
   {
     "rank": 285,
@@ -4272,7 +5124,10 @@
     "headroom": 0.0866,
     "person_h": 0.9134,
     "person_area": 0.5517,
-    "caption": "迪丽热巴 · 精选棚拍 #285"
+    "caption": "迪丽热巴 · 精选棚拍 #285",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 246
   },
   {
     "rank": 286,
@@ -4287,7 +5142,10 @@
     "headroom": 0.0638,
     "person_h": 0.9362,
     "person_area": 0.4253,
-    "caption": "迪丽热巴 · 精选棚拍 #286"
+    "caption": "迪丽热巴 · 精选棚拍 #286",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 318
   },
   {
     "rank": 287,
@@ -4302,7 +5160,10 @@
     "headroom": 0.0885,
     "person_h": 0.9115,
     "person_area": 0.5047,
-    "caption": "迪丽热巴 · 精选棚拍 #287"
+    "caption": "迪丽热巴 · 精选棚拍 #287",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 72
   },
   {
     "rank": 288,
@@ -4317,7 +5178,10 @@
     "headroom": 0.0703,
     "person_h": 0.9297,
     "person_area": 0.5698,
-    "caption": "迪丽热巴 · 精选棚拍 #288"
+    "caption": "迪丽热巴 · 精选棚拍 #288",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 317
   },
   {
     "rank": 289,
@@ -4332,7 +5196,10 @@
     "headroom": 0.1152,
     "person_h": 0.8848,
     "person_area": 0.5283,
-    "caption": "迪丽热巴 · 精选棚拍 #289"
+    "caption": "迪丽热巴 · 精选棚拍 #289",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 245
   },
   {
     "rank": 290,
@@ -4347,7 +5214,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5442,
-    "caption": "迪丽热巴 · 精选棚拍 #290"
+    "caption": "迪丽热巴 · 精选棚拍 #290",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 71
   },
   {
     "rank": 291,
@@ -4362,7 +5232,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5461,
-    "caption": "迪丽热巴 · 精选棚拍 #291"
+    "caption": "迪丽热巴 · 精选棚拍 #291",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 70
   },
   {
     "rank": 292,
@@ -4377,7 +5250,10 @@
     "headroom": 0.1016,
     "person_h": 0.8984,
     "person_area": 0.4967,
-    "caption": "迪丽热巴 · 精选棚拍 #292"
+    "caption": "迪丽热巴 · 精选棚拍 #292",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 244
   },
   {
     "rank": 293,
@@ -4392,7 +5268,10 @@
     "headroom": 0.0911,
     "person_h": 0.9089,
     "person_area": 0.4668,
-    "caption": "迪丽热巴 · 精选棚拍 #293"
+    "caption": "迪丽热巴 · 精选棚拍 #293",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 69
   },
   {
     "rank": 294,
@@ -4407,7 +5286,10 @@
     "headroom": 0.0788,
     "person_h": 0.9212,
     "person_area": 0.5343,
-    "caption": "迪丽热巴 · 精选棚拍 #294"
+    "caption": "迪丽热巴 · 精选棚拍 #294",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 316
   },
   {
     "rank": 295,
@@ -4422,7 +5304,10 @@
     "headroom": 0.1172,
     "person_h": 0.8828,
     "person_area": 0.4949,
-    "caption": "迪丽热巴 · 精选棚拍 #295"
+    "caption": "迪丽热巴 · 精选棚拍 #295",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 315
   },
   {
     "rank": 296,
@@ -4437,7 +5322,10 @@
     "headroom": 0.0514,
     "person_h": 0.9486,
     "person_area": 0.6234,
-    "caption": "迪丽热巴 · 精选棚拍 #296"
+    "caption": "迪丽热巴 · 精选棚拍 #296",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 68
   },
   {
     "rank": 297,
@@ -4452,7 +5340,10 @@
     "headroom": 0.0814,
     "person_h": 0.9186,
     "person_area": 0.6911,
-    "caption": "迪丽热巴 · 精选棚拍 #297"
+    "caption": "迪丽热巴 · 精选棚拍 #297",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 314
   },
   {
     "rank": 298,
@@ -4467,7 +5358,10 @@
     "headroom": 0.0924,
     "person_h": 0.9076,
     "person_area": 0.5841,
-    "caption": "迪丽热巴 · 精选棚拍 #298"
+    "caption": "迪丽热巴 · 精选棚拍 #298",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 67
   },
   {
     "rank": 299,
@@ -4482,7 +5376,10 @@
     "headroom": 0.0579,
     "person_h": 0.9421,
     "person_area": 0.5132,
-    "caption": "迪丽热巴 · 精选棚拍 #299"
+    "caption": "迪丽热巴 · 精选棚拍 #299",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 243
   },
   {
     "rank": 300,
@@ -4497,7 +5394,10 @@
     "headroom": 0.0918,
     "person_h": 0.9082,
     "person_area": 0.5528,
-    "caption": "迪丽热巴 · 精选棚拍 #300"
+    "caption": "迪丽热巴 · 精选棚拍 #300",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 66
   },
   {
     "rank": 301,
@@ -4512,7 +5412,10 @@
     "headroom": 0.1185,
     "person_h": 0.8815,
     "person_area": 0.5006,
-    "caption": "迪丽热巴 · 精选棚拍 #301"
+    "caption": "迪丽热巴 · 精选棚拍 #301",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 65
   },
   {
     "rank": 302,
@@ -4527,7 +5430,10 @@
     "headroom": 0.0964,
     "person_h": 0.9036,
     "person_area": 0.643,
-    "caption": "迪丽热巴 · 精选棚拍 #302"
+    "caption": "迪丽热巴 · 精选棚拍 #302",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 242
   },
   {
     "rank": 303,
@@ -4542,7 +5448,10 @@
     "headroom": 0.0964,
     "person_h": 0.9036,
     "person_area": 0.4772,
-    "caption": "迪丽热巴 · 精选棚拍 #303"
+    "caption": "迪丽热巴 · 精选棚拍 #303",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 313
   },
   {
     "rank": 304,
@@ -4557,7 +5466,10 @@
     "headroom": 0.0508,
     "person_h": 0.9492,
     "person_area": 0.6438,
-    "caption": "迪丽热巴 · 精选棚拍 #304"
+    "caption": "迪丽热巴 · 精选棚拍 #304",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 312
   },
   {
     "rank": 305,
@@ -4572,7 +5484,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.6451,
-    "caption": "迪丽热巴 · 精选棚拍 #305"
+    "caption": "迪丽热巴 · 精选棚拍 #305",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 64
   },
   {
     "rank": 306,
@@ -4587,7 +5502,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5321,
-    "caption": "迪丽热巴 · 精选棚拍 #306"
+    "caption": "迪丽热巴 · 精选棚拍 #306",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 241
   },
   {
     "rank": 307,
@@ -4602,7 +5520,10 @@
     "headroom": 0.0977,
     "person_h": 0.9023,
     "person_area": 0.5792,
-    "caption": "迪丽热巴 · 精选棚拍 #307"
+    "caption": "迪丽热巴 · 精选棚拍 #307",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 63
   },
   {
     "rank": 308,
@@ -4617,7 +5538,10 @@
     "headroom": 0.0892,
     "person_h": 0.9108,
     "person_area": 0.6472,
-    "caption": "迪丽热巴 · 精选棚拍 #308"
+    "caption": "迪丽热巴 · 精选棚拍 #308",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 62
   },
   {
     "rank": 309,
@@ -4632,7 +5556,10 @@
     "headroom": 0.1042,
     "person_h": 0.8958,
     "person_area": 0.5701,
-    "caption": "迪丽热巴 · 精选棚拍 #309"
+    "caption": "迪丽热巴 · 精选棚拍 #309",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 311
   },
   {
     "rank": 310,
@@ -4647,7 +5574,10 @@
     "headroom": 0.0924,
     "person_h": 0.9076,
     "person_area": 0.5548,
-    "caption": "迪丽热巴 · 精选棚拍 #310"
+    "caption": "迪丽热巴 · 精选棚拍 #310",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 61
   },
   {
     "rank": 311,
@@ -4662,7 +5592,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.5765,
-    "caption": "迪丽热巴 · 精选棚拍 #311"
+    "caption": "迪丽热巴 · 精选棚拍 #311",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 240
   },
   {
     "rank": 312,
@@ -4677,7 +5610,10 @@
     "headroom": 0.0742,
     "person_h": 0.9258,
     "person_area": 0.5231,
-    "caption": "迪丽热巴 · 精选棚拍 #312"
+    "caption": "迪丽热巴 · 精选棚拍 #312",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 310
   },
   {
     "rank": 313,
@@ -4692,7 +5628,10 @@
     "headroom": 0.0586,
     "person_h": 0.9414,
     "person_area": 0.5398,
-    "caption": "迪丽热巴 · 精选棚拍 #313"
+    "caption": "迪丽热巴 · 精选棚拍 #313",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 60
   },
   {
     "rank": 314,
@@ -4707,7 +5646,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.665,
-    "caption": "迪丽热巴 · 精选棚拍 #314"
+    "caption": "迪丽热巴 · 精选棚拍 #314",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 59
   },
   {
     "rank": 315,
@@ -4722,7 +5664,10 @@
     "headroom": 0.1094,
     "person_h": 0.8906,
     "person_area": 0.4586,
-    "caption": "迪丽热巴 · 精选棚拍 #315"
+    "caption": "迪丽热巴 · 精选棚拍 #315",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 239
   },
   {
     "rank": 316,
@@ -4737,7 +5682,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.4861,
-    "caption": "迪丽热巴 · 精选棚拍 #316"
+    "caption": "迪丽热巴 · 精选棚拍 #316",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 309
   },
   {
     "rank": 317,
@@ -4752,7 +5700,10 @@
     "headroom": 0.1113,
     "person_h": 0.8887,
     "person_area": 0.468,
-    "caption": "迪丽热巴 · 精选棚拍 #317"
+    "caption": "迪丽热巴 · 精选棚拍 #317",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 58
   },
   {
     "rank": 318,
@@ -4767,7 +5718,10 @@
     "headroom": 0.0645,
     "person_h": 0.9355,
     "person_area": 0.6452,
-    "caption": "迪丽热巴 · 精选棚拍 #318"
+    "caption": "迪丽热巴 · 精选棚拍 #318",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 308
   },
   {
     "rank": 319,
@@ -4782,7 +5736,10 @@
     "headroom": 0.0964,
     "person_h": 0.9036,
     "person_area": 0.5379,
-    "caption": "迪丽热巴 · 精选棚拍 #319"
+    "caption": "迪丽热巴 · 精选棚拍 #319",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 238
   },
   {
     "rank": 320,
@@ -4797,7 +5754,10 @@
     "headroom": 0.0853,
     "person_h": 0.9147,
     "person_area": 0.4639,
-    "caption": "迪丽热巴 · 精选棚拍 #320"
+    "caption": "迪丽热巴 · 精选棚拍 #320",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 57
   },
   {
     "rank": 321,
@@ -4812,7 +5772,10 @@
     "headroom": 0.0983,
     "person_h": 0.9017,
     "person_area": 0.6962,
-    "caption": "迪丽热巴 · 精选棚拍 #321"
+    "caption": "迪丽热巴 · 精选棚拍 #321",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 307
   },
   {
     "rank": 322,
@@ -4827,7 +5790,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5067,
-    "caption": "迪丽热巴 · 精选棚拍 #322"
+    "caption": "迪丽热巴 · 精选棚拍 #322",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 56
   },
   {
     "rank": 323,
@@ -4842,7 +5808,10 @@
     "headroom": 0.0859,
     "person_h": 0.9141,
     "person_area": 0.5708,
-    "caption": "迪丽热巴 · 精选棚拍 #323"
+    "caption": "迪丽热巴 · 精选棚拍 #323",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 55
   },
   {
     "rank": 324,
@@ -4857,7 +5826,10 @@
     "headroom": 0.1035,
     "person_h": 0.8965,
     "person_area": 0.4748,
-    "caption": "迪丽热巴 · 精选棚拍 #324"
+    "caption": "迪丽热巴 · 精选棚拍 #324",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 237
   },
   {
     "rank": 325,
@@ -4872,7 +5844,10 @@
     "headroom": 0.0365,
     "person_h": 0.9635,
     "person_area": 0.617,
-    "caption": "迪丽热巴 · 精选棚拍 #325"
+    "caption": "迪丽热巴 · 精选棚拍 #325",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 306
   },
   {
     "rank": 326,
@@ -4887,7 +5862,10 @@
     "headroom": 0.0898,
     "person_h": 0.9102,
     "person_area": 0.6377,
-    "caption": "迪丽热巴 · 精选棚拍 #326"
+    "caption": "迪丽热巴 · 精选棚拍 #326",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 54
   },
   {
     "rank": 327,
@@ -4902,7 +5880,10 @@
     "headroom": 0.0801,
     "person_h": 0.9199,
     "person_area": 0.4478,
-    "caption": "迪丽热巴 · 精选棚拍 #327"
+    "caption": "迪丽热巴 · 精选棚拍 #327",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 53
   },
   {
     "rank": 328,
@@ -4917,7 +5898,10 @@
     "headroom": 0.1113,
     "person_h": 0.8887,
     "person_area": 0.5751,
-    "caption": "迪丽热巴 · 精选棚拍 #328"
+    "caption": "迪丽热巴 · 精选棚拍 #328",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 236
   },
   {
     "rank": 329,
@@ -4932,7 +5916,10 @@
     "headroom": 0.1003,
     "person_h": 0.8997,
     "person_area": 0.4493,
-    "caption": "迪丽热巴 · 精选棚拍 #329"
+    "caption": "迪丽热巴 · 精选棚拍 #329",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 52
   },
   {
     "rank": 330,
@@ -4947,7 +5934,10 @@
     "headroom": 0.0527,
     "person_h": 0.9473,
     "person_area": 0.6923,
-    "caption": "迪丽热巴 · 精选棚拍 #330"
+    "caption": "迪丽热巴 · 精选棚拍 #330",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 305
   },
   {
     "rank": 331,
@@ -4962,7 +5952,10 @@
     "headroom": 0.1055,
     "person_h": 0.8945,
     "person_area": 0.4655,
-    "caption": "迪丽热巴 · 精选棚拍 #331"
+    "caption": "迪丽热巴 · 精选棚拍 #331",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 235
   },
   {
     "rank": 332,
@@ -4977,7 +5970,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5407,
-    "caption": "迪丽热巴 · 精选棚拍 #332"
+    "caption": "迪丽热巴 · 精选棚拍 #332",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 304
   },
   {
     "rank": 333,
@@ -4992,7 +5988,10 @@
     "headroom": 0.0846,
     "person_h": 0.9154,
     "person_area": 0.3662,
-    "caption": "迪丽热巴 · 精选棚拍 #333"
+    "caption": "迪丽热巴 · 精选棚拍 #333",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 51
   },
   {
     "rank": 334,
@@ -5007,7 +6006,10 @@
     "headroom": 0.0866,
     "person_h": 0.9134,
     "person_area": 0.5686,
-    "caption": "迪丽热巴 · 精选棚拍 #334"
+    "caption": "迪丽热巴 · 精选棚拍 #334",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 50
   },
   {
     "rank": 335,
@@ -5022,7 +6024,10 @@
     "headroom": 0.099,
     "person_h": 0.901,
     "person_area": 0.3597,
-    "caption": "迪丽热巴 · 精选棚拍 #335"
+    "caption": "迪丽热巴 · 精选棚拍 #335",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 49
   },
   {
     "rank": 336,
@@ -5037,7 +6042,10 @@
     "headroom": 0.1022,
     "person_h": 0.8978,
     "person_area": 0.5069,
-    "caption": "迪丽热巴 · 精选棚拍 #336"
+    "caption": "迪丽热巴 · 精选棚拍 #336",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 234
   },
   {
     "rank": 337,
@@ -5052,7 +6060,10 @@
     "headroom": 0.1042,
     "person_h": 0.8958,
     "person_area": 0.5745,
-    "caption": "迪丽热巴 · 精选棚拍 #337"
+    "caption": "迪丽热巴 · 精选棚拍 #337",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 48
   },
   {
     "rank": 338,
@@ -5067,7 +6078,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.4881,
-    "caption": "迪丽热巴 · 精选棚拍 #338"
+    "caption": "迪丽热巴 · 精选棚拍 #338",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 303
   },
   {
     "rank": 339,
@@ -5082,7 +6096,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.6133,
-    "caption": "迪丽热巴 · 精选棚拍 #339"
+    "caption": "迪丽热巴 · 精选棚拍 #339",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 302
   },
   {
     "rank": 340,
@@ -5097,7 +6114,10 @@
     "headroom": 0.082,
     "person_h": 0.918,
     "person_area": 0.483,
-    "caption": "迪丽热巴 · 精选棚拍 #340"
+    "caption": "迪丽热巴 · 精选棚拍 #340",
+    "era": "latest",
+    "era_label": "2025–26 最新",
+    "added_order": 301
   },
   {
     "rank": 341,
@@ -5112,7 +6132,10 @@
     "headroom": 0.1081,
     "person_h": 0.8919,
     "person_area": 0.509,
-    "caption": "迪丽热巴 · 精选棚拍 #341"
+    "caption": "迪丽热巴 · 精选棚拍 #341",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 47
   },
   {
     "rank": 342,
@@ -5127,7 +6150,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.635,
-    "caption": "迪丽热巴 · 精选棚拍 #342"
+    "caption": "迪丽热巴 · 精选棚拍 #342",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 233
   },
   {
     "rank": 343,
@@ -5142,7 +6168,10 @@
     "headroom": 0.0534,
     "person_h": 0.9466,
     "person_area": 0.4833,
-    "caption": "迪丽热巴 · 精选棚拍 #343"
+    "caption": "迪丽热巴 · 精选棚拍 #343",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 46
   },
   {
     "rank": 344,
@@ -5157,7 +6186,10 @@
     "headroom": 0.0762,
     "person_h": 0.9238,
     "person_area": 0.5379,
-    "caption": "迪丽热巴 · 精选棚拍 #344"
+    "caption": "迪丽热巴 · 精选棚拍 #344",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 232
   },
   {
     "rank": 345,
@@ -5172,7 +6204,10 @@
     "headroom": 0.0951,
     "person_h": 0.9049,
     "person_area": 0.528,
-    "caption": "迪丽热巴 · 精选棚拍 #345"
+    "caption": "迪丽热巴 · 精选棚拍 #345",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 45
   },
   {
     "rank": 346,
@@ -5187,7 +6222,10 @@
     "headroom": 0.099,
     "person_h": 0.901,
     "person_area": 0.5267,
-    "caption": "迪丽热巴 · 精选棚拍 #346"
+    "caption": "迪丽热巴 · 精选棚拍 #346",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 44
   },
   {
     "rank": 347,
@@ -5202,7 +6240,10 @@
     "headroom": 0.0807,
     "person_h": 0.9193,
     "person_area": 0.5023,
-    "caption": "迪丽热巴 · 精选棚拍 #347"
+    "caption": "迪丽热巴 · 精选棚拍 #347",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 43
   },
   {
     "rank": 348,
@@ -5217,7 +6258,10 @@
     "headroom": 0.0879,
     "person_h": 0.9121,
     "person_area": 0.4786,
-    "caption": "迪丽热巴 · 精选棚拍 #348"
+    "caption": "迪丽热巴 · 精选棚拍 #348",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 231
   },
   {
     "rank": 349,
@@ -5232,7 +6276,10 @@
     "headroom": 0.0957,
     "person_h": 0.9043,
     "person_area": 0.4714,
-    "caption": "迪丽热巴 · 精选棚拍 #349"
+    "caption": "迪丽热巴 · 精选棚拍 #349",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 42
   },
   {
     "rank": 350,
@@ -5247,7 +6294,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5194,
-    "caption": "迪丽热巴 · 精选棚拍 #350"
+    "caption": "迪丽热巴 · 精选棚拍 #350",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 41
   },
   {
     "rank": 351,
@@ -5262,7 +6312,10 @@
     "headroom": 0.0645,
     "person_h": 0.9355,
     "person_area": 0.5506,
-    "caption": "迪丽热巴 · 精选棚拍 #351"
+    "caption": "迪丽热巴 · 精选棚拍 #351",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 230
   },
   {
     "rank": 352,
@@ -5277,7 +6330,10 @@
     "headroom": 0.071,
     "person_h": 0.929,
     "person_area": 0.4905,
-    "caption": "迪丽热巴 · 精选棚拍 #352"
+    "caption": "迪丽热巴 · 精选棚拍 #352",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 40
   },
   {
     "rank": 353,
@@ -5292,7 +6348,10 @@
     "headroom": 0.0716,
     "person_h": 0.9284,
     "person_area": 0.5994,
-    "caption": "迪丽热巴 · 精选棚拍 #353"
+    "caption": "迪丽热巴 · 精选棚拍 #353",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 229
   },
   {
     "rank": 354,
@@ -5307,7 +6366,10 @@
     "headroom": 0.0924,
     "person_h": 0.9076,
     "person_area": 0.4159,
-    "caption": "迪丽热巴 · 精选棚拍 #354"
+    "caption": "迪丽热巴 · 精选棚拍 #354",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 39
   },
   {
     "rank": 355,
@@ -5322,7 +6384,10 @@
     "headroom": 0.0794,
     "person_h": 0.9206,
     "person_area": 0.4846,
-    "caption": "迪丽热巴 · 精选棚拍 #355"
+    "caption": "迪丽热巴 · 精选棚拍 #355",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 38
   },
   {
     "rank": 356,
@@ -5337,7 +6402,10 @@
     "headroom": 0.0488,
     "person_h": 0.9512,
     "person_area": 0.6181,
-    "caption": "迪丽热巴 · 精选棚拍 #356"
+    "caption": "迪丽热巴 · 精选棚拍 #356",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 37
   },
   {
     "rank": 357,
@@ -5352,7 +6420,10 @@
     "headroom": 0.1113,
     "person_h": 0.8887,
     "person_area": 0.6532,
-    "caption": "迪丽热巴 · 精选棚拍 #357"
+    "caption": "迪丽热巴 · 精选棚拍 #357",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 228
   },
   {
     "rank": 358,
@@ -5367,7 +6438,10 @@
     "headroom": 0.0951,
     "person_h": 0.9049,
     "person_area": 0.5266,
-    "caption": "迪丽热巴 · 精选棚拍 #358"
+    "caption": "迪丽热巴 · 精选棚拍 #358",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 36
   },
   {
     "rank": 359,
@@ -5382,7 +6456,10 @@
     "headroom": 0.1185,
     "person_h": 0.8815,
     "person_area": 0.642,
-    "caption": "迪丽热巴 · 精选棚拍 #359"
+    "caption": "迪丽热巴 · 精选棚拍 #359",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 35
   },
   {
     "rank": 360,
@@ -5397,7 +6474,10 @@
     "headroom": 0.069,
     "person_h": 0.931,
     "person_area": 0.6171,
-    "caption": "迪丽热巴 · 精选棚拍 #360"
+    "caption": "迪丽热巴 · 精选棚拍 #360",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 227
   },
   {
     "rank": 361,
@@ -5412,7 +6492,10 @@
     "headroom": 0.0742,
     "person_h": 0.9219,
     "person_area": 0.4622,
-    "caption": "迪丽热巴 · 精选棚拍 #361"
+    "caption": "迪丽热巴 · 精选棚拍 #361",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 34
   },
   {
     "rank": 362,
@@ -5427,7 +6510,10 @@
     "headroom": 0.0924,
     "person_h": 0.9076,
     "person_area": 0.5501,
-    "caption": "迪丽热巴 · 精选棚拍 #362"
+    "caption": "迪丽热巴 · 精选棚拍 #362",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 226
   },
   {
     "rank": 363,
@@ -5442,7 +6528,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.5515,
-    "caption": "迪丽热巴 · 精选棚拍 #363"
+    "caption": "迪丽热巴 · 精选棚拍 #363",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 33
   },
   {
     "rank": 364,
@@ -5457,7 +6546,10 @@
     "headroom": 0.0495,
     "person_h": 0.9505,
     "person_area": 0.606,
-    "caption": "迪丽热巴 · 精选棚拍 #364"
+    "caption": "迪丽热巴 · 精选棚拍 #364",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 32
   },
   {
     "rank": 365,
@@ -5472,7 +6564,10 @@
     "headroom": 0.0566,
     "person_h": 0.9434,
     "person_area": 0.5442,
-    "caption": "迪丽热巴 · 精选棚拍 #365"
+    "caption": "迪丽热巴 · 精选棚拍 #365",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 31
   },
   {
     "rank": 366,
@@ -5487,7 +6582,10 @@
     "headroom": 0.1146,
     "person_h": 0.8854,
     "person_area": 0.5279,
-    "caption": "迪丽热巴 · 精选棚拍 #366"
+    "caption": "迪丽热巴 · 精选棚拍 #366",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 225
   },
   {
     "rank": 367,
@@ -5502,7 +6600,10 @@
     "headroom": 0.0365,
     "person_h": 0.9635,
     "person_area": 0.6472,
-    "caption": "迪丽热巴 · 精选棚拍 #367"
+    "caption": "迪丽热巴 · 精选棚拍 #367",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 30
   },
   {
     "rank": 368,
@@ -5517,7 +6618,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5561,
-    "caption": "迪丽热巴 · 精选棚拍 #368"
+    "caption": "迪丽热巴 · 精选棚拍 #368",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 29
   },
   {
     "rank": 369,
@@ -5532,7 +6636,10 @@
     "headroom": 0.0931,
     "person_h": 0.9069,
     "person_area": 0.5012,
-    "caption": "迪丽热巴 · 精选棚拍 #369"
+    "caption": "迪丽热巴 · 精选棚拍 #369",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 28
   },
   {
     "rank": 370,
@@ -5547,7 +6654,10 @@
     "headroom": 0.1029,
     "person_h": 0.8971,
     "person_area": 0.4116,
-    "caption": "迪丽热巴 · 精选棚拍 #370"
+    "caption": "迪丽热巴 · 精选棚拍 #370",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 224
   },
   {
     "rank": 371,
@@ -5562,7 +6672,10 @@
     "headroom": 0.0898,
     "person_h": 0.9102,
     "person_area": 0.4053,
-    "caption": "迪丽热巴 · 精选棚拍 #371"
+    "caption": "迪丽热巴 · 精选棚拍 #371",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 223
   },
   {
     "rank": 372,
@@ -5577,7 +6690,10 @@
     "headroom": 0.0996,
     "person_h": 0.9004,
     "person_area": 0.4693,
-    "caption": "迪丽热巴 · 精选棚拍 #372"
+    "caption": "迪丽热巴 · 精选棚拍 #372",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 27
   },
   {
     "rank": 373,
@@ -5592,7 +6708,10 @@
     "headroom": 0.0996,
     "person_h": 0.9004,
     "person_area": 0.5035,
-    "caption": "迪丽热巴 · 精选棚拍 #373"
+    "caption": "迪丽热巴 · 精选棚拍 #373",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 26
   },
   {
     "rank": 374,
@@ -5607,7 +6726,10 @@
     "headroom": 0.0892,
     "person_h": 0.9108,
     "person_area": 0.4869,
-    "caption": "迪丽热巴 · 精选棚拍 #374"
+    "caption": "迪丽热巴 · 精选棚拍 #374",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 25
   },
   {
     "rank": 375,
@@ -5622,7 +6744,10 @@
     "headroom": 0.1042,
     "person_h": 0.8958,
     "person_area": 0.4909,
-    "caption": "迪丽热巴 · 精选棚拍 #375"
+    "caption": "迪丽热巴 · 精选棚拍 #375",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 222
   },
   {
     "rank": 376,
@@ -5637,7 +6762,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.6078,
-    "caption": "迪丽热巴 · 精选棚拍 #376"
+    "caption": "迪丽热巴 · 精选棚拍 #376",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 24
   },
   {
     "rank": 377,
@@ -5652,7 +6780,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.6309,
-    "caption": "迪丽热巴 · 精选棚拍 #377"
+    "caption": "迪丽热巴 · 精选棚拍 #377",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 23
   },
   {
     "rank": 378,
@@ -5667,7 +6798,10 @@
     "headroom": 0.0892,
     "person_h": 0.9108,
     "person_area": 0.4974,
-    "caption": "迪丽热巴 · 精选棚拍 #378"
+    "caption": "迪丽热巴 · 精选棚拍 #378",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 22
   },
   {
     "rank": 379,
@@ -5682,7 +6816,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.5778,
-    "caption": "迪丽热巴 · 精选棚拍 #379"
+    "caption": "迪丽热巴 · 精选棚拍 #379",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 221
   },
   {
     "rank": 380,
@@ -5697,7 +6834,10 @@
     "headroom": 0.084,
     "person_h": 0.916,
     "person_area": 0.7074,
-    "caption": "迪丽热巴 · 精选棚拍 #380"
+    "caption": "迪丽热巴 · 精选棚拍 #380",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 220
   },
   {
     "rank": 381,
@@ -5712,7 +6852,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.5846,
-    "caption": "迪丽热巴 · 精选棚拍 #381"
+    "caption": "迪丽热巴 · 精选棚拍 #381",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 21
   },
   {
     "rank": 382,
@@ -5727,7 +6870,10 @@
     "headroom": 0.0592,
     "person_h": 0.9408,
     "person_area": 0.5255,
-    "caption": "迪丽热巴 · 精选棚拍 #382"
+    "caption": "迪丽热巴 · 精选棚拍 #382",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 20
   },
   {
     "rank": 383,
@@ -5742,7 +6888,10 @@
     "headroom": 0.0964,
     "person_h": 0.9036,
     "person_area": 0.4366,
-    "caption": "迪丽热巴 · 精选棚拍 #383"
+    "caption": "迪丽热巴 · 精选棚拍 #383",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 19
   },
   {
     "rank": 384,
@@ -5757,7 +6906,10 @@
     "headroom": 0.0579,
     "person_h": 0.9421,
     "person_area": 0.6148,
-    "caption": "迪丽热巴 · 精选棚拍 #384"
+    "caption": "迪丽热巴 · 精选棚拍 #384",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 219
   },
   {
     "rank": 385,
@@ -5772,7 +6924,10 @@
     "headroom": 0.0391,
     "person_h": 0.9609,
     "person_area": 0.5517,
-    "caption": "迪丽热巴 · 精选棚拍 #385"
+    "caption": "迪丽热巴 · 精选棚拍 #385",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 18
   },
   {
     "rank": 386,
@@ -5787,7 +6942,10 @@
     "headroom": 0.1094,
     "person_h": 0.8906,
     "person_area": 0.5866,
-    "caption": "迪丽热巴 · 精选棚拍 #386"
+    "caption": "迪丽热巴 · 精选棚拍 #386",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 17
   },
   {
     "rank": 387,
@@ -5802,7 +6960,10 @@
     "headroom": 0.097,
     "person_h": 0.903,
     "person_area": 0.4807,
-    "caption": "迪丽热巴 · 精选棚拍 #387"
+    "caption": "迪丽热巴 · 精选棚拍 #387",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 16
   },
   {
     "rank": 388,
@@ -5817,7 +6978,10 @@
     "headroom": 0.071,
     "person_h": 0.929,
     "person_area": 0.6513,
-    "caption": "迪丽热巴 · 精选棚拍 #388"
+    "caption": "迪丽热巴 · 精选棚拍 #388",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 218
   },
   {
     "rank": 389,
@@ -5832,7 +6996,10 @@
     "headroom": 0.0931,
     "person_h": 0.9069,
     "person_area": 0.5676,
-    "caption": "迪丽热巴 · 精选棚拍 #389"
+    "caption": "迪丽热巴 · 精选棚拍 #389",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 217
   },
   {
     "rank": 390,
@@ -5847,7 +7014,10 @@
     "headroom": 0.056,
     "person_h": 0.944,
     "person_area": 0.6193,
-    "caption": "迪丽热巴 · 精选棚拍 #390"
+    "caption": "迪丽热巴 · 精选棚拍 #390",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 15
   },
   {
     "rank": 391,
@@ -5862,7 +7032,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.6095,
-    "caption": "迪丽热巴 · 精选棚拍 #391"
+    "caption": "迪丽热巴 · 精选棚拍 #391",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 14
   },
   {
     "rank": 392,
@@ -5877,7 +7050,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.637,
-    "caption": "迪丽热巴 · 精选棚拍 #392"
+    "caption": "迪丽热巴 · 精选棚拍 #392",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 13
   },
   {
     "rank": 393,
@@ -5892,7 +7068,10 @@
     "headroom": 0.0632,
     "person_h": 0.9368,
     "person_area": 0.6564,
-    "caption": "迪丽热巴 · 精选棚拍 #393"
+    "caption": "迪丽热巴 · 精选棚拍 #393",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 216
   },
   {
     "rank": 394,
@@ -5907,7 +7086,10 @@
     "headroom": 0.1178,
     "person_h": 0.8822,
     "person_area": 0.6218,
-    "caption": "迪丽热巴 · 精选棚拍 #394"
+    "caption": "迪丽热巴 · 精选棚拍 #394",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 12
   },
   {
     "rank": 395,
@@ -5922,7 +7104,10 @@
     "headroom": 0.1042,
     "person_h": 0.8958,
     "person_area": 0.487,
-    "caption": "迪丽热巴 · 精选棚拍 #395"
+    "caption": "迪丽热巴 · 精选棚拍 #395",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 11
   },
   {
     "rank": 396,
@@ -5937,7 +7122,10 @@
     "headroom": 0.084,
     "person_h": 0.916,
     "person_area": 0.4407,
-    "caption": "迪丽热巴 · 精选棚拍 #396"
+    "caption": "迪丽热巴 · 精选棚拍 #396",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 10
   },
   {
     "rank": 397,
@@ -5952,7 +7140,10 @@
     "headroom": 0.1185,
     "person_h": 0.8815,
     "person_area": 0.4302,
-    "caption": "迪丽热巴 · 精选棚拍 #397"
+    "caption": "迪丽热巴 · 精选棚拍 #397",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 215
   },
   {
     "rank": 398,
@@ -5967,7 +7158,10 @@
     "headroom": 0.0964,
     "person_h": 0.9036,
     "person_area": 0.5471,
-    "caption": "迪丽热巴 · 精选棚拍 #398"
+    "caption": "迪丽热巴 · 精选棚拍 #398",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 214
   },
   {
     "rank": 399,
@@ -5982,7 +7176,10 @@
     "headroom": 0.097,
     "person_h": 0.903,
     "person_area": 0.5235,
-    "caption": "迪丽热巴 · 精选棚拍 #399"
+    "caption": "迪丽热巴 · 精选棚拍 #399",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 9
   },
   {
     "rank": 400,
@@ -5997,7 +7194,10 @@
     "headroom": 0.1042,
     "person_h": 0.8958,
     "person_area": 0.6033,
-    "caption": "迪丽热巴 · 精选棚拍 #400"
+    "caption": "迪丽热巴 · 精选棚拍 #400",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 8
   },
   {
     "rank": 401,
@@ -6012,7 +7212,10 @@
     "headroom": 0.0729,
     "person_h": 0.9271,
     "person_area": 0.3844,
-    "caption": "迪丽热巴 · 精选棚拍 #401"
+    "caption": "迪丽热巴 · 精选棚拍 #401",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 7
   },
   {
     "rank": 402,
@@ -6027,7 +7230,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.6536,
-    "caption": "迪丽热巴 · 精选棚拍 #402"
+    "caption": "迪丽热巴 · 精选棚拍 #402",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 213
   },
   {
     "rank": 403,
@@ -6042,7 +7248,10 @@
     "headroom": 0.1068,
     "person_h": 0.8932,
     "person_area": 0.5129,
-    "caption": "迪丽热巴 · 精选棚拍 #403"
+    "caption": "迪丽热巴 · 精选棚拍 #403",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 6
   },
   {
     "rank": 404,
@@ -6057,7 +7266,10 @@
     "headroom": 0.0697,
     "person_h": 0.9303,
     "person_area": 0.5806,
-    "caption": "迪丽热巴 · 精选棚拍 #404"
+    "caption": "迪丽热巴 · 精选棚拍 #404",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 5
   },
   {
     "rank": 405,
@@ -6072,7 +7284,10 @@
     "headroom": 0.0586,
     "person_h": 0.9414,
     "person_area": 0.6591,
-    "caption": "迪丽热巴 · 精选棚拍 #405"
+    "caption": "迪丽热巴 · 精选棚拍 #405",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 4
   },
   {
     "rank": 406,
@@ -6087,7 +7302,10 @@
     "headroom": 0.0352,
     "person_h": 0.9648,
     "person_area": 0.5322,
-    "caption": "迪丽热巴 · 精选棚拍 #406"
+    "caption": "迪丽热巴 · 精选棚拍 #406",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 212
   },
   {
     "rank": 407,
@@ -6102,7 +7320,10 @@
     "headroom": 0.0495,
     "person_h": 0.9505,
     "person_area": 0.5437,
-    "caption": "迪丽热巴 · 精选棚拍 #407"
+    "caption": "迪丽热巴 · 精选棚拍 #407",
+    "era": "added",
+    "era_label": "近期新增",
+    "added_order": 211
   },
   {
     "rank": 408,
@@ -6117,7 +7338,10 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.5155,
-    "caption": "迪丽热巴 · 精选棚拍 #408"
+    "caption": "迪丽热巴 · 精选棚拍 #408",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 3
   },
   {
     "rank": 409,
@@ -6132,7 +7356,10 @@
     "headroom": 0.0944,
     "person_h": 0.9056,
     "person_area": 0.4015,
-    "caption": "迪丽热巴 · 精选棚拍 #409"
+    "caption": "迪丽热巴 · 精选棚拍 #409",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 2
   },
   {
     "rank": 410,
@@ -6147,6 +7374,9 @@
     "headroom": 0.0521,
     "person_h": 0.9479,
     "person_area": 0.6072,
-    "caption": "迪丽热巴 · 精选棚拍 #410"
+    "caption": "迪丽热巴 · 精选棚拍 #410",
+    "era": "archive",
+    "era_label": "经典典藏",
+    "added_order": 1
   }
 ]
