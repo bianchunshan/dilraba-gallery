@@ -64,7 +64,7 @@ def build():
     c90 = sum(1 for p in photos if p["score"] >= 9.0)
 
     # Channel switcher pills (All-Stars + 4 individual star channels)
-    v = "?v=2"
+    v = "?v=3"
     ch_pills = [
         f'<button class="ch-pill" data-slug="all" role="tab" aria-selected="false">'
         f'<span class="ch-av-all" aria-hidden="true">✦</span>'
@@ -1129,7 +1129,7 @@ footer {{
 <footer id="site-footer">MINGXINGKU · 星光高定棚拍画廊 · 四频道共 {total_all} 张（迪丽热巴 · 杨幂 · 倪妮 · 关之琳）· 统一比例与棚拍光影精修</footer>
 
 <script>
-const IMG_VER = '?v=2';
+const IMG_VER = '?v=3';
 const CHANNELS = {channels_json};
 const chMap = Object.fromEntries(CHANNELS.map(c => [c.slug, c]));
 const ALL_META = {{
