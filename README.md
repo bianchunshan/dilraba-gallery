@@ -1,6 +1,6 @@
 # Curated Studio Portrait Hub · 星光高定统一比例精选画廊
 
-在线画廊：**https://pikanchuan86.github.io/dilraba-gallery/**
+在线画廊（短链）：**https://muse4.vercel.app**（GitHub Pages 备用镜像：[pikanchuan86.github.io/dilraba-gallery](https://pikanchuan86.github.io/dilraba-gallery/)）
 
 本项目是一个纯静态多频道高定人像写真画廊与 Apple Silicon 加速自动化人像标准化管线实践。全站共收录 **4 位明星频道、1,610 张**人工全量审片复核通过的高清棚拍人像（`1024×1536` WebP + `480w/720w` 响应式缩略图），所有频道严格统一面部比例、眼线位置、头顶留白与棚拍亮度标准，同时按气质配备专属高调柔光棚拍底色。
 
@@ -8,10 +8,10 @@
 
 | 频道 | 直达链接 | 精选数量 | 专属棚拍光影底色 | 实测面部高度 (`face_h`) | 实测眼线 (`eye_y`) |
 |---|---|---:|---|---:|---:|
-| **迪丽热巴** | [#dilraba](https://pikanchuan86.github.io/dilraba-gallery/#dilraba) | **410** | 冰蓝白高调柔光 | `22.7% ± 0.8%` | `25.1% ± 0.9%` |
-| **杨幂** | [#yangmi](https://pikanchuan86.github.io/dilraba-gallery/#yangmi) | **400** | 香槟淡紫白高调柔光 | `22.5% ± 0.6%` | `25.2% ± 0.9%` |
-| **倪妮** | [#nini](https://pikanchuan86.github.io/dilraba-gallery/#nini) | **400** | 浅雾银灰高调柔光 | `22.5% ± 0.5%` | `25.0% ± 1.0%` |
-| **关之琳** | [#guanzhilin](https://pikanchuan86.github.io/dilraba-gallery/#guanzhilin) | **400** | 珍珠暖象牙高调柔光（含经典港风超分修复） | `22.5% ± 0.9%` | `25.1% ± 0.9%` |
+| **迪丽热巴** | [#dilraba](https://muse4.vercel.app/#dilraba) | **410** | 冰蓝白高调柔光 | `22.7% ± 0.8%` | `25.1% ± 0.9%` |
+| **杨幂** | [#yangmi](https://muse4.vercel.app/#yangmi) | **400** | 香槟淡紫白高调柔光 | `22.5% ± 0.6%` | `25.2% ± 0.9%` |
+| **倪妮** | [#nini](https://muse4.vercel.app/#nini) | **400** | 浅雾银灰高调柔光 | `22.5% ± 0.5%` | `25.0% ± 1.0%` |
+| **关之琳** | [#guanzhilin](https://muse4.vercel.app/#guanzhilin) | **400** | 珍珠暖象牙高调柔光（含经典港风超分修复） | `22.5% ± 0.9%` | `25.1% ± 0.9%` |
 
 ## 核心特性
 
@@ -34,6 +34,7 @@
 ├── build_gallery.py             # 重建多频道 index.html
 ├── generate_thumbs.py           # 从 images/ 重建缩略图
 ├── verify_gallery.py            # 全频道一致性校验
+├── vercel.json                  # Vercel 短链边缘重写与静态缓存配置
 ├── CURATION_STANDARD.md         # 精选与统一比例抠图修图标准
 └── LICENSE                      # MIT License
 ```

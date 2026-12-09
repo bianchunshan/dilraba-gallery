@@ -1,0 +1,32 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/images/:path*",
+      "destination": "https://pikanchuan86.github.io/dilraba-gallery/images/:path*"
+    },
+    {
+      "source": "/thumbs/:path*",
+      "destination": "https://pikanchuan86.github.io/dilraba-gallery/thumbs/:path*"
+    },
+    {
+      "source": "/channels/:slug/images/:path*",
+      "destination": "https://pikanchuan86.github.io/dilraba-gallery/channels/:slug/images/:path*"
+    },
+    {
+      "source": "/channels/:slug/thumbs/:path*",
+      "destination": "https://pikanchuan86.github.io/dilraba-gallery/channels/:slug/thumbs/:path*"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)\\.webp",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, s-maxage=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}

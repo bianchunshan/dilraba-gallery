@@ -1,0 +1,10 @@
+.git
+.vercel
+images
+thumbs
+channels/*/images
+channels/*/thumbs
+*.py
+README.md
+CURATION_STANDARD.md
+LICENSE
