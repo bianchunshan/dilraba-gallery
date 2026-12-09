@@ -1,6 +1,6 @@
 # Curated Studio Portrait Hub · 星光高定统一比例精选画廊
 
-在线画廊：**https://bianchunshan.github.io/dilraba-gallery/**
+在线画廊：**https://pikanchuan86.github.io/dilraba-gallery/**
 
 本项目是一个纯静态多频道高定人像写真画廊与 Apple Silicon 加速自动化人像标准化管线实践。全站共收录 **4 位明星频道、665 张**人工全量审片复核通过的高清棚拍人像（`1024×1536` WebP + `480w/720w` 响应式缩略图），所有频道严格统一面部比例、眼线位置、头顶留白与棚拍亮度标准，同时按气质配备专属高调柔光棚拍底色。
 
@@ -8,10 +8,10 @@
 
 | 频道 | 直达链接 | 精选数量 | 专属棚拍光影底色 | 实测面部高度 (`face_h`) | 实测眼线 (`eye_y`) |
 |---|---|---:|---|---:|---:|
-| **迪丽热巴** | [#dilraba](https://bianchunshan.github.io/dilraba-gallery/#dilraba) | **410** | 冰蓝白高调柔光 | `22.7% ± 0.8%` | `25.1% ± 0.9%` |
-| **杨幂** | [#yangmi](https://bianchunshan.github.io/dilraba-gallery/#yangmi) | **115** | 香槟淡紫白高调柔光 | `22.4% ± 0.5%` | `25.1% ± 0.8%` |
-| **倪妮** | [#nini](https://bianchunshan.github.io/dilraba-gallery/#nini) | **82** | 浅雾银灰高调柔光 | `22.5% ± 0.2%` | `24.8% ± 0.5%` |
-| **关之琳** | [#guanzhilin](https://bianchunshan.github.io/dilraba-gallery/#guanzhilin) | **58** | 珍珠暖象牙高调柔光（含经典港风超分修复） | `22.5% ± 0.3%` | `24.9% ± 0.6%` |
+| **迪丽热巴** | [#dilraba](https://pikanchuan86.github.io/dilraba-gallery/#dilraba) | **410** | 冰蓝白高调柔光 | `22.7% ± 0.8%` | `25.1% ± 0.9%` |
+| **杨幂** | [#yangmi](https://pikanchuan86.github.io/dilraba-gallery/#yangmi) | **115** | 香槟淡紫白高调柔光 | `22.4% ± 0.5%` | `25.1% ± 0.8%` |
+| **倪妮** | [#nini](https://pikanchuan86.github.io/dilraba-gallery/#nini) | **82** | 浅雾银灰高调柔光 | `22.5% ± 0.2%` | `24.8% ± 0.5%` |
+| **关之琳** | [#guanzhilin](https://pikanchuan86.github.io/dilraba-gallery/#guanzhilin) | **58** | 珍珠暖象牙高调柔光（含经典港风超分修复） | `22.5% ± 0.3%` | `24.9% ± 0.6%` |
 
 ## 核心特性
 
