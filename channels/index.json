@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "dilraba",
+    "name": "迪丽热巴",
+    "en_name": "Dilraba Dilmurat",
+    "subtitle": "明艳高定 · 冰蓝白柔光棚拍",
+    "count": 410,
+    "cover": "thumbs/480/dilraba_001.webp",
+    "data_url": "new_photos.json"
+  },
+  {
+    "slug": "yangmi",
+    "name": "杨幂",
+    "en_name": "Yang Mi",
+    "subtitle": "星光红毯 · 柔光香槟淡紫白棚拍",
+    "count": 115,
+    "cover": "channels/yangmi/thumbs/480/yangmi_001.webp",
+    "data_url": "channels/yangmi/photos.json"
+  },
+  {
+    "slug": "nini",
+    "name": "倪妮",
+    "en_name": "Ni Ni",
+    "subtitle": "电影感高定 · 浅雾银灰棚拍",
+    "count": 82,
+    "cover": "channels/nini/thumbs/480/nini_001.webp",
+    "data_url": "channels/nini/photos.json"
+  },
+  {
+    "slug": "guanzhilin",
+    "name": "关之琳",
+    "en_name": "Rosamund Kwan",
+    "subtitle": "港风绝代芳华 · 珍珠暖象牙棚拍",
+    "count": 58,
+    "cover": "channels/guanzhilin/thumbs/480/guanzhilin_001.webp",
+    "data_url": "channels/guanzhilin/photos.json"
+  }
+]
